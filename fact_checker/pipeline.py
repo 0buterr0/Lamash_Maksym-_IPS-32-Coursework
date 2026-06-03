@@ -7,7 +7,7 @@ from fact_checker.db import FactDatabase
 from fact_checker.models import SourceArticle, VerifiedFact
 from fact_checker.ollama_client import OllamaClient
 from fact_checker.sources import get_sources
-from fact_checker.text import is_death_claim_text
+from fact_checker.text import is_death_claim_text, keyword_score
 
 
 logger = logging.getLogger(__name__)
@@ -107,11 +107,48 @@ class FactCheckPipeline:
                 except Exception as exc:
                     logger.warning("%s failed: %s", source_name, exc)
 
+        articles.extend(self._load_cached_articles(claim))
+        articles = self._dedupe_by_url(articles)
+
         return sorted(
             articles,
             key=lambda article: article.relevance_score,
             reverse=True,
         )
+
+    def _load_cached_articles(self, claim: str) -> list[SourceArticle]:
+        """Підвантажує раніше збережені статті з бази даних як додаткові
+        джерела. Це робить накопичену базу корисною: новини, зібрані під час
+        попередніх перевірок, повторно використовуються й проходять ті самі
+        семантичні фільтри, що й свіжозібрані статті."""
+        try:
+            cached = self.db.load_articles()
+        except Exception as exc:
+            logger.warning("Could not load cached articles from database: %s", exc)
+            return []
+
+        for article in cached:
+            haystack = " ".join(
+                part for part in [article.title, article.snippet or ""] if part
+            )
+            article.relevance_score = keyword_score(claim, haystack)
+            article.source_name = f"{article.source_name} (архів)"
+
+        logger.info("Loaded %s cached article(s) from database", len(cached))
+        return cached
+
+    def _dedupe_by_url(self, articles: list[SourceArticle]) -> list[SourceArticle]:
+        """Прибирає повтори за URL. Свіжозібрані статті йдуть першими, тому за
+        наявності дубліката зберігається саме свіжа версія, а не архівна."""
+        seen: set[str] = set()
+        deduped: list[SourceArticle] = []
+        for article in articles:
+            key = article.url or f"{article.source_name}:{article.title}"
+            if key in seen:
+                continue
+            seen.add(key)
+            deduped.append(article)
+        return deduped
 
     def _should_use_deterministic_verdict(
         self,

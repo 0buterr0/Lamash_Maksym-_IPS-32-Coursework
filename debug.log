@@ -1514,3 +1514,1570 @@ requests.exceptions.ReadTimeout: HTTPConnectionPool(host='localhost', port=11434
 22:33:11 | DEBUG   | fact_checker.db | Saving fact into SQLite database: C:\Users\2005s\PycharmProjects\coursework\facts.sqlite3
 22:33:11 | INFO    | fact_checker.pipeline | Saved checked fact to database with id=8
 22:33:11 | INFO    | __main__ | HTTP 127.0.0.1 - "POST /api/check HTTP/1.1" 200 -
+13:41:10 | INFO    | fact_checker.logging_config | Debug logging enabled. Console output is mirrored to C:\Users\2005s\PycharmProjects\coursework\debug.log
+13:41:10 | INFO    | __main__ | Fact checker GUI: http://localhost:8000
+13:41:10 | INFO    | __main__ | Paste a claim in the browser. Every pipeline step will print here.
+13:41:12 | INFO    | __main__ | HTTP 127.0.0.1 - "GET / HTTP/1.1" 200 -
+13:41:12 | INFO    | __main__ | HTTP 127.0.0.1 - "GET /web/styles.css HTTP/1.1" 200 -
+13:41:12 | INFO    | __main__ | HTTP 127.0.0.1 - "GET /web/app.js HTTP/1.1" 200 -
+13:41:13 | INFO    | __main__ | HTTP 127.0.0.1 - "GET /favicon.ico HTTP/1.1" 404 -
+13:41:56 | INFO    | __main__ | POST /api/check received from browser
+13:41:56 | INFO    | __main__ | GUI request: claim='milk is black?' model=gemma:latest per_source_limit=1
+13:41:56 | INFO    | fact_checker.pipeline | Starting fact check: milk is black?
+13:41:56 | INFO    | fact_checker.pipeline | Collecting articles from 15 sources
+13:41:56 | DEBUG   | fact_checker.sources.rss | BBC News: loading feed https://feeds.bbci.co.uk/news/rss.xml
+13:41:56 | DEBUG   | fact_checker.sources.rss | Sky News: loading feed https://feeds.skynews.com/feeds/rss/world.xml
+13:41:56 | DEBUG   | fact_checker.sources.rss | Associated Press: loading feed https://apnews.com/hub/ap-top-news?output=rss
+13:41:56 | DEBUG   | fact_checker.sources.rss | CNN: loading feed http://rss.cnn.com/rss/edition.rss
+13:41:56 | DEBUG   | fact_checker.sources.rss | The New York Times: loading feed https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml
+13:41:56 | DEBUG   | fact_checker.sources.rss | The Guardian: loading feed https://www.theguardian.com/world/rss
+13:41:56 | DEBUG   | fact_checker.sources.rss | Al Jazeera: loading feed https://www.aljazeera.com/xml/rss/all.xml
+13:41:56 | DEBUG   | fact_checker.sources.rss | NPR: loading feed https://feeds.npr.org/1001/rss.xml
+13:41:57 | DEBUG   | fact_checker.sources.rss | CNN: google news search milk is black?
+13:41:57 | DEBUG   | fact_checker.sources.rss | NPR: google news search milk is black?
+13:41:57 | DEBUG   | fact_checker.sources.rss | BBC News: google news search milk is black?
+13:41:57 | DEBUG   | fact_checker.sources.rss | Al Jazeera: google news search milk is black?
+13:41:57 | DEBUG   | fact_checker.sources.rss | The New York Times: google news search milk is black?
+13:41:57 | DEBUG   | fact_checker.sources.rss | Sky News: google news search milk is black?
+13:41:58 | DEBUG   | fact_checker.sources.rss | The Guardian: google news search milk is black?
+13:41:58 | DEBUG   | fact_checker.sources.rss | Associated Press: google news search milk is black?
+13:41:58 | DEBUG   | fact_checker.sources.rss | CNN: google news search milk black
+13:41:58 | DEBUG   | fact_checker.sources.rss | Sky News: google news search milk black
+13:41:58 | DEBUG   | fact_checker.sources.rss | BBC News: google news search milk black
+13:41:58 | DEBUG   | fact_checker.sources.rss | NPR: google news search milk black
+13:41:58 | DEBUG   | fact_checker.sources.rss | Al Jazeera: google news search milk black
+13:41:58 | DEBUG   | fact_checker.sources.rss | The New York Times: google news search milk black
+13:41:59 | DEBUG   | fact_checker.sources.rss | The Guardian: google news search milk black
+13:41:59 | DEBUG   | fact_checker.sources.rss | Sky News: loaded 10 feed item(s), 0 search item(s)
+13:41:59 | DEBUG   | fact_checker.sources.rss | DW: loading feed https://rss.dw.com/xml/rss-en-all
+13:41:59 | INFO    | fact_checker.pipeline | Sky News returned 0 relevant article(s)
+13:41:59 | DEBUG   | fact_checker.sources.rss | CNN: loaded 50 feed item(s), 199 search item(s)
+13:41:59 | DEBUG   | fact_checker.sources.rss | France 24: loading feed https://www.france24.com/en/rss
+13:41:59 | INFO    | fact_checker.pipeline | CNN returned 0 relevant article(s)
+13:41:59 | DEBUG   | fact_checker.sources.rss | Associated Press: google news search milk black
+13:41:59 | DEBUG   | fact_checker.sources.rss | BBC News: loaded 35 feed item(s), 200 search item(s)
+13:41:59 | DEBUG   | fact_checker.sources.rss | Euronews: loading feed https://www.euronews.com/rss?level=theme&name=news
+13:41:59 | INFO    | fact_checker.pipeline | BBC News returned 0 relevant article(s)
+13:41:59 | DEBUG   | fact_checker.sources.rss | DW: google news search milk is black?
+13:41:59 | DEBUG   | fact_checker.sources.rss | The New York Times: loaded 28 feed item(s), 200 search item(s)
+13:41:59 | DEBUG   | fact_checker.sources.rss | Politico: loading feed https://rss.politico.com/politics-news.xml
+13:41:59 | INFO    | fact_checker.pipeline | The New York Times returned 0 relevant article(s)
+13:41:59 | DEBUG   | fact_checker.sources.rss | NPR: loaded 10 feed item(s), 200 search item(s)
+13:41:59 | DEBUG   | fact_checker.sources.rss | NPR: loading article text score=1.00 url=https://news.google.com/rss/articles/CBMiU0FVX3lxTE9qOExpc0c5bV81MHJ2Qko2bGxWcmtQZUpRdXlwQUZfT201QWhsVElaaVUzSkk0SHQ4REEyazlpVWNQZmlQbTlKT1d1aVdyTzBBQ29n?oc=5
+13:41:59 | DEBUG   | fact_checker.sources.rss | France 24: google news search milk is black?
+13:41:59 | DEBUG   | fact_checker.sources.rss | Al Jazeera: loaded 25 feed item(s), 200 search item(s)
+13:41:59 | DEBUG   | fact_checker.sources.rss | CBS News: loading feed https://www.cbsnews.com/latest/rss/main
+13:41:59 | INFO    | fact_checker.pipeline | Al Jazeera returned 0 relevant article(s)
+13:42:00 | DEBUG   | fact_checker.sources.rss | The Guardian: loaded 45 feed item(s), 200 search item(s)
+13:42:00 | DEBUG   | fact_checker.sources.rss | The Guardian: loading article text score=1.00 url=https://news.google.com/rss/articles/CBMidEFVX3lxTE9fNGZkMFd1ZmZ6NG5fMGptOUZVNUwwdFBadS12TV95dno0TEhLMkVkRWRrUnVwVDFUQ0VubHNEMTh1N3Q1eFFuZFZ5X01FNFpjUHNXbmJIckRxTGpISmRlQnZ0ZmdZTC12Q0F1R2JhVVlPVzNY?oc=5
+13:42:00 | DEBUG   | fact_checker.sources.rss | Euronews: google news search milk is black?
+13:42:00 | DEBUG   | fact_checker.sources.rss | Associated Press: loaded 0 feed item(s), 200 search item(s)
+13:42:00 | DEBUG   | fact_checker.sources.rss | ABC News: loading feed https://abcnews.go.com/abcnews/topstories
+13:42:00 | INFO    | fact_checker.pipeline | Associated Press returned 0 relevant article(s)
+13:42:00 | DEBUG   | fact_checker.sources.rss | Politico: google news search milk is black?
+13:42:00 | DEBUG   | fact_checker.sources.rss | CBS News: google news search milk is black?
+13:42:00 | DEBUG   | fact_checker.sources.rss | DW: google news search milk black
+13:42:01 | DEBUG   | fact_checker.sources.rss | France 24: google news search milk black
+13:42:01 | DEBUG   | fact_checker.sources.rss | Euronews: google news search milk black
+13:42:01 | DEBUG   | fact_checker.sources.rss | NPR: article text chars=832 title=Dustin Lance Black, Inspired By Harvey Milk - NPR
+13:42:01 | DEBUG   | fact_checker.sources.rss | NBC News: loading feed https://feeds.nbcnews.com/nbcnews/public/news
+13:42:01 | INFO    | fact_checker.pipeline | NPR returned 1 relevant article(s)
+13:42:01 | DEBUG   | fact_checker.sources.rss | The Guardian: article text chars=832 title=Black Milk, Royal Court, London - The Guardian
+13:42:01 | INFO    | fact_checker.pipeline | The Guardian returned 1 relevant article(s)
+13:42:01 | DEBUG   | fact_checker.sources.rss | Politico: google news search milk black
+13:42:01 | DEBUG   | fact_checker.sources.rss | ABC News: google news search milk is black?
+13:42:01 | DEBUG   | fact_checker.sources.rss | NBC News: google news search milk is black?
+13:42:01 | DEBUG   | fact_checker.sources.rss | CBS News: google news search milk black
+13:42:01 | DEBUG   | fact_checker.sources.rss | DW: loaded 140 feed item(s), 200 search item(s)
+13:42:01 | INFO    | fact_checker.pipeline | DW returned 0 relevant article(s)
+13:42:02 | DEBUG   | fact_checker.sources.rss | France 24: loaded 24 feed item(s), 192 search item(s)
+13:42:02 | INFO    | fact_checker.pipeline | France 24 returned 0 relevant article(s)
+13:42:02 | DEBUG   | fact_checker.sources.rss | Euronews: loaded 50 feed item(s), 200 search item(s)
+13:42:02 | INFO    | fact_checker.pipeline | Euronews returned 0 relevant article(s)
+13:42:02 | DEBUG   | fact_checker.sources.rss | ABC News: google news search milk black
+13:42:02 | DEBUG   | fact_checker.sources.rss | Politico: loaded 30 feed item(s), 200 search item(s)
+13:42:02 | INFO    | fact_checker.pipeline | Politico returned 0 relevant article(s)
+13:42:02 | DEBUG   | fact_checker.sources.rss | CBS News: loaded 30 feed item(s), 200 search item(s)
+13:42:02 | DEBUG   | fact_checker.sources.rss | CBS News: loading article text score=1.00 url=https://news.google.com/rss/articles/CBMifkFVX3lxTFBVQzRmZkwySEZ0X2Y4MVVub0xoR0hnd0dla0Q2N2NBREpJUjlQZzdMeXByVjVsNGgyZmhLVkNTQ0FRMW90ZGVnSmNYcFRCNDRTbjhjdlFzRHNHMmd4T2pYMVl2X2R6VlJ4TWFIVmg5WE8zcTZSWVNteHdvWlJLQQ?oc=5
+13:42:02 | DEBUG   | fact_checker.sources.rss | NBC News: google news search milk black
+13:42:02 | DEBUG   | fact_checker.sources.rss | ABC News: loaded 25 feed item(s), 6 search item(s)
+13:42:02 | INFO    | fact_checker.pipeline | ABC News returned 0 relevant article(s)
+13:42:03 | DEBUG   | fact_checker.sources.rss | CBS News: article text chars=832 title=Moms Sharing Milk On The Black Market - CBS News
+13:42:03 | INFO    | fact_checker.pipeline | CBS News returned 1 relevant article(s)
+13:42:03 | DEBUG   | fact_checker.sources.rss | NBC News: loaded 25 feed item(s), 200 search item(s)
+13:42:03 | DEBUG   | fact_checker.sources.rss | NBC News: loading article text score=1.00 url=https://news.google.com/rss/articles/CBMiUEFVX3lxTE1fcWx4UW1ZVmpjaXByX0Y2V2sxSkx0TUxiVlRJeHBXTVUxU1ZBelpsaGhUaldleXRwSlB1OUxGVDlvUnh0WTR2VHVmeHVlLXR2?oc=5
+13:42:04 | DEBUG   | fact_checker.sources.rss | NBC News: article text chars=832 title=Black kids twice as likely to have food sensitivities to peanuts, eggs, milk - NBC News
+13:42:04 | INFO    | fact_checker.pipeline | NBC News returned 1 relevant article(s)
+13:42:04 | INFO    | fact_checker.ollama_client | Deterministic semantic filter kept 4/4 article(s)
+13:42:04 | INFO    | fact_checker.ollama_client | Deterministic keep [context 1.00] NPR: Dustin Lance Black, Inspired By Harvey Milk - NPR
+13:42:04 | INFO    | fact_checker.ollama_client | Deterministic keep [context 1.00] The Guardian: Black Milk, Royal Court, London - The Guardian
+13:42:04 | INFO    | fact_checker.ollama_client | Deterministic keep [context 1.00] CBS News: Moms Sharing Milk On The Black Market - CBS News
+13:42:04 | INFO    | fact_checker.ollama_client | Deterministic keep [context 1.00] NBC News: Black kids twice as likely to have food sensitivities to peanuts, eggs, milk - NBC News
+13:42:51 | WARNING | fact_checker.ollama_client | Ollama semantic filter unavailable/slow (HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=45)). Using deterministic filter.
+13:42:51 | INFO    | fact_checker.pipeline | Collected 4 source articles. Sending to Ollama.
+13:42:51 | INFO    | fact_checker.ollama_client | Calling Ollama model=gemma:latest url=http://localhost:11434 with 4 article(s)
+13:43:28 | DEBUG   | fact_checker.ollama_client | Raw Ollama response: {
+  "verdict": "not_enough_evidence",
+  "verified_story": "The provided sources do not contain any information regarding the claim that milk is black.",
+  "confidence": 0.0,
+  "agreed_points": [],
+  "disputed_points": [],
+  "missing_context": "The sources primarily address the use of cookies and privacy settings, rather than the claim about the color of milk."
+}
+13:43:28 | INFO    | fact_checker.pipeline | Ollama returned verdict=not_enough_evidence confidence=0.00
+13:43:28 | DEBUG   | fact_checker.db | Saving fact into SQLite database: C:\Users\2005s\PycharmProjects\coursework\facts.sqlite3
+13:43:28 | INFO    | fact_checker.pipeline | Saved checked fact to database with id=9
+13:43:28 | INFO    | __main__ | HTTP 127.0.0.1 - "POST /api/check HTTP/1.1" 200 -
+13:44:17 | INFO    | __main__ | POST /api/check received from browser
+13:44:17 | INFO    | __main__ | GUI request: claim='the war in Ukraine is ended' model=gemma:latest per_source_limit=1
+13:44:17 | INFO    | fact_checker.pipeline | Starting fact check: the war in Ukraine is ended
+13:44:17 | INFO    | fact_checker.pipeline | Collecting articles from 15 sources
+13:44:17 | DEBUG   | fact_checker.sources.rss | BBC News: loading feed https://feeds.bbci.co.uk/news/rss.xml
+13:44:17 | DEBUG   | fact_checker.sources.rss | Sky News: loading feed https://feeds.skynews.com/feeds/rss/world.xml
+13:44:17 | DEBUG   | fact_checker.sources.rss | Associated Press: loading feed https://apnews.com/hub/ap-top-news?output=rss
+13:44:17 | DEBUG   | fact_checker.sources.rss | CNN: loading feed http://rss.cnn.com/rss/edition.rss
+13:44:17 | DEBUG   | fact_checker.sources.rss | The New York Times: loading feed https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml
+13:44:17 | DEBUG   | fact_checker.sources.rss | The Guardian: loading feed https://www.theguardian.com/world/rss
+13:44:17 | DEBUG   | fact_checker.sources.rss | Al Jazeera: loading feed https://www.aljazeera.com/xml/rss/all.xml
+13:44:17 | DEBUG   | fact_checker.sources.rss | NPR: loading feed https://feeds.npr.org/1001/rss.xml
+13:44:17 | DEBUG   | fact_checker.sources.rss | CNN: google news search the war in Ukraine is ended
+13:44:18 | DEBUG   | fact_checker.sources.rss | BBC News: google news search the war in Ukraine is ended
+13:44:18 | DEBUG   | fact_checker.sources.rss | Al Jazeera: google news search the war in Ukraine is ended
+13:44:18 | DEBUG   | fact_checker.sources.rss | NPR: google news search the war in Ukraine is ended
+13:44:18 | DEBUG   | fact_checker.sources.rss | The New York Times: google news search the war in Ukraine is ended
+13:44:18 | DEBUG   | fact_checker.sources.rss | Sky News: google news search the war in Ukraine is ended
+13:44:18 | DEBUG   | fact_checker.sources.rss | The Guardian: google news search the war in Ukraine is ended
+13:44:18 | DEBUG   | fact_checker.sources.rss | Associated Press: google news search the war in Ukraine is ended
+13:44:18 | DEBUG   | fact_checker.sources.rss | CNN: google news search war ukraine ended
+13:44:19 | DEBUG   | fact_checker.sources.rss | Sky News: google news search war ukraine ended
+13:44:19 | DEBUG   | fact_checker.sources.rss | BBC News: google news search war ukraine ended
+13:44:19 | DEBUG   | fact_checker.sources.rss | The New York Times: google news search war ukraine ended
+13:44:19 | DEBUG   | fact_checker.sources.rss | NPR: google news search war ukraine ended
+13:44:19 | DEBUG   | fact_checker.sources.rss | Al Jazeera: google news search war ukraine ended
+13:44:19 | DEBUG   | fact_checker.sources.rss | The Guardian: google news search war ukraine ended
+13:44:19 | DEBUG   | fact_checker.sources.rss | Sky News: loaded 10 feed item(s), 0 search item(s)
+13:44:19 | DEBUG   | fact_checker.sources.rss | DW: loading feed https://rss.dw.com/xml/rss-en-all
+13:44:19 | INFO    | fact_checker.pipeline | Sky News returned 0 relevant article(s)
+13:44:19 | DEBUG   | fact_checker.sources.rss | CNN: loaded 50 feed item(s), 200 search item(s)
+13:44:19 | DEBUG   | fact_checker.sources.rss | CNN: loading article text score=0.67 url=https://news.google.com/rss/articles/CBMigAFBVV95cUxQOU0zVjBkRW1xUWQ0MGJyVjZERVZDeWtfdWYwajE5ZVl0TkNQdTlOOXpOYVluY0pKc2NwTFdrZ3V5cjBETUIxNmdnb0RJU1FqYUh2bVBtY1NXS0tUb1F0SjdqQU1SeERaOTVYM3VlV2MyZGdXRTdXMzNsUk93blF5bQ?oc=5
+13:44:19 | DEBUG   | fact_checker.sources.rss | Associated Press: google news search war ukraine ended
+13:44:20 | DEBUG   | fact_checker.sources.rss | DW: google news search the war in Ukraine is ended
+13:44:20 | DEBUG   | fact_checker.sources.rss | BBC News: loaded 35 feed item(s), 200 search item(s)
+13:44:20 | DEBUG   | fact_checker.sources.rss | BBC News: loading article text score=0.67 url=https://news.google.com/rss/articles/CBMiWkFVX3lxTE1LUk9ZTEN4ZU1lQ25HZEFVdnZhekZrTk0yY050TjhJTjFPT0o5WkFmVTZjY2JKaDlYSFEyUUJpbUxLRU1hZldRZlVsYmE3UEJkaW9ERkM1eXRGUQ?oc=5
+13:44:20 | DEBUG   | fact_checker.sources.rss | The New York Times: loaded 28 feed item(s), 200 search item(s)
+13:44:20 | DEBUG   | fact_checker.sources.rss | The New York Times: loading article text score=0.67 url=https://news.google.com/rss/articles/CBMimgFBVV95cUxQR0ZRb001QWNXVk9WUVdtSVBCdkxEbTI1UWJUUjhUZmVmNUZuc1dIcndwYWNSVlM1SG9TLWtEd3o5OGdVbGZXbUhydlhlVXNfUllZLW9leWVtS29zRzZMTkRVbFhxNkpuY3NTTmYxNXg1TGFHQmtWaFRqV1FvTHFoYVBGblg2T0xXTFQzMV9vZVFhTmtRLXBNOUZB?oc=5
+13:44:20 | DEBUG   | fact_checker.sources.rss | NPR: loaded 10 feed item(s), 200 search item(s)
+13:44:20 | DEBUG   | fact_checker.sources.rss | NPR: loading article text score=1.00 url=https://news.google.com/rss/articles/CBMiugFBVV95cUxQWllOaEpDZEUxX0RHTWJwR25YSFBoSHVNNmpYZE9hZmVOSWwyaXh0VVk4dVN5Ry0tSVY2bVNTUjBpZ1VQMXkxRlR5U0JMSW0yZm14dXg0VnBqMzJub29FQTJQcUZURmVmWHVFeUNBenpRU3FjVEdCbjVPWFNCWXFrRHJDVk9KbGVkdU5XN2FveTFRMlVPZUladDkxMGg1RXljT3hZQVpGSVBaaHdjaUFNZnVpU1ZTNG96NlE?oc=5
+13:44:20 | DEBUG   | fact_checker.sources.rss | The Guardian: loaded 45 feed item(s), 200 search item(s)
+13:44:20 | DEBUG   | fact_checker.sources.rss | The Guardian: loading article text score=0.67 url=https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWmFTclV5d0t6WS1tcEhwaG9UVHdIb08xSUR6bHpxWkNfdzlvZjhJZTJ5Y1NjWEQxRXdjbU50RXhHTkEtM04tWkdkbzdwSkp1dzNfTnpNTFZhZW5PcFNDYU85UGVsTHIyZS1NUFdjWThOaHQ1WEc1aHVSYk1tdHpxNVRkMmRLbEk1Mnk3RG1lT2U3N2t0eVhMdWp0bkVlVGlRVXo5emZCTzAwZms4WnNZYkZRcmo4UkxObWNJ?oc=5
+13:44:20 | DEBUG   | fact_checker.sources.rss | Al Jazeera: loaded 25 feed item(s), 200 search item(s)
+13:44:20 | DEBUG   | fact_checker.sources.rss | Al Jazeera: loading article text score=0.67 url=https://news.google.com/rss/articles/CBMioAFBVV95cUxOTU1Eb3U2UWpZNmQwdkkxYjR4cHFkMWxWanIxdjQ2ek1aNmVkVmQzV1ZkTVZEbHZmYjR6WHRuT1dfNm90bk1HYTB1XzdfX09PVFZJUE1za1dPRzNrbFZrMUNXdTZjczU3QWRxQThqaG5lUEZIei0xaW5zMDEtQTh2NXMyNXdrUlluNExuNmlMYWRSdnZST3EtSmNscTNxV19G0gGmAUFVX3lxTFBVRmpkek1FcXNMd0Q3aHItenlUaFd5dFFOeHpHZDBVbzFEQ2R4cTMzTVF5T20xSnRnUks0M08zYTBPU2g5SjVmdmoyemUzOXhWUGEzbTBlbWcwX2RPRFpTU25LNlNpaE1hcURQal9aOEVLbDJqMEo1cFM0RktkV3B5ejdfYmk2VEFpODRNV0lwWW9KcDctbnVHeUwya2U5S2tVY0xaOUE?oc=5
+13:44:21 | DEBUG   | fact_checker.sources.rss | Associated Press: loaded 0 feed item(s), 200 search item(s)
+13:44:21 | DEBUG   | fact_checker.sources.rss | Associated Press: loading article text score=0.67 url=https://news.google.com/rss/articles/CBMimgFBVV95cUxNUnBDOE82RmJOQm9MUWxDRnJteVkwU2FseW0yOE5TM1NteWtMb1EwMzJYOWVISFFsODJZNG1QMzQzYXZ5Vm56WkdNMElhUEowb2hwNVFiYzVLQ3pEMmhxMndyQVpHbWs5UXpjNHJaTUtiODV2VVktbkNjSWRhTVA5Q0lfSEE1Qzl0QUdSaGRodGVXbmMyNVJvRlN3?oc=5
+13:44:21 | DEBUG   | fact_checker.sources.rss | CNN: article text chars=832 title=Robots are redefining the war in Ukraine – and forcing Russia onto the back foot - CNN
+13:44:21 | DEBUG   | fact_checker.sources.rss | France 24: loading feed https://www.france24.com/en/rss
+13:44:21 | INFO    | fact_checker.pipeline | CNN returned 1 relevant article(s)
+13:44:21 | DEBUG   | fact_checker.sources.rss | DW: google news search war ukraine ended
+13:44:21 | DEBUG   | fact_checker.sources.rss | BBC News: article text chars=832 title=Can the EU find a Russia whisperer to mediate an end to the war in Ukraine? - BBC
+13:44:21 | DEBUG   | fact_checker.sources.rss | Euronews: loading feed https://www.euronews.com/rss?level=theme&name=news
+13:44:21 | INFO    | fact_checker.pipeline | BBC News returned 1 relevant article(s)
+13:44:21 | DEBUG   | fact_checker.sources.rss | The New York Times: article text chars=832 title=How War Reshapes Street Style in Ukraine - The New York Times
+13:44:21 | DEBUG   | fact_checker.sources.rss | Politico: loading feed https://rss.politico.com/politics-news.xml
+13:44:21 | INFO    | fact_checker.pipeline | The New York Times returned 1 relevant article(s)
+13:44:21 | DEBUG   | fact_checker.sources.rss | The Guardian: article text chars=832 title=Ukraine war briefing: Big drone deal awaits Trump signature, says Zelenskyy - The Guardian
+13:44:21 | DEBUG   | fact_checker.sources.rss | CBS News: loading feed https://www.cbsnews.com/latest/rss/main
+13:44:21 | DEBUG   | fact_checker.sources.rss | France 24: google news search the war in Ukraine is ended
+13:44:21 | INFO    | fact_checker.pipeline | The Guardian returned 1 relevant article(s)
+13:44:22 | DEBUG   | fact_checker.sources.rss | NPR: article text chars=832 title=Peace talks in Geneva to end Russia's war in Ukraine have ended. What's next? - NPR
+13:44:22 | DEBUG   | fact_checker.sources.rss | ABC News: loading feed https://abcnews.go.com/abcnews/topstories
+13:44:22 | INFO    | fact_checker.pipeline | NPR returned 1 relevant article(s)
+13:44:22 | DEBUG   | fact_checker.sources.rss | Al Jazeera: article text chars=832 title=Is the war in Ukraine entering a new phase? - Al Jazeera
+13:44:22 | DEBUG   | fact_checker.sources.rss | NBC News: loading feed https://feeds.nbcnews.com/nbcnews/public/news
+13:44:22 | INFO    | fact_checker.pipeline | Al Jazeera returned 1 relevant article(s)
+13:44:22 | DEBUG   | fact_checker.sources.rss | Politico: google news search the war in Ukraine is ended
+13:44:22 | DEBUG   | fact_checker.sources.rss | Euronews: google news search the war in Ukraine is ended
+13:44:22 | DEBUG   | fact_checker.sources.rss | Associated Press: article text chars=832 title=With a stalemate in Ukraine and discontent at home, Putin seems ready to escalate his war - AP News
+13:44:22 | INFO    | fact_checker.pipeline | Associated Press returned 1 relevant article(s)
+13:44:22 | DEBUG   | fact_checker.sources.rss | CBS News: google news search the war in Ukraine is ended
+13:44:22 | DEBUG   | fact_checker.sources.rss | DW: loaded 140 feed item(s), 200 search item(s)
+13:44:22 | DEBUG   | fact_checker.sources.rss | DW: loading article text score=0.67 url=https://www.dw.com/en/putin-offers-debt-relief-to-new-recruits-for-ukraine-war/a-77292937?maca=en-rss-en-all-1573-xml-mrss
+13:44:23 | DEBUG   | fact_checker.sources.rss | NBC News: google news search the war in Ukraine is ended
+13:44:23 | DEBUG   | fact_checker.sources.rss | France 24: google news search war ukraine ended
+13:44:23 | DEBUG   | fact_checker.sources.rss | ABC News: google news search the war in Ukraine is ended
+13:44:23 | DEBUG   | fact_checker.sources.rss | Politico: google news search war ukraine ended
+13:44:23 | DEBUG   | fact_checker.sources.rss | DW: article text chars=2672 title=Putin offers debt relief to new recruits for Ukraine war
+13:44:23 | INFO    | fact_checker.pipeline | DW returned 1 relevant article(s)
+13:44:23 | DEBUG   | fact_checker.sources.rss | Euronews: google news search war ukraine ended
+13:44:23 | DEBUG   | fact_checker.sources.rss | CBS News: google news search war ukraine ended
+13:44:24 | DEBUG   | fact_checker.sources.rss | ABC News: google news search war ukraine ended
+13:44:24 | DEBUG   | fact_checker.sources.rss | NBC News: google news search war ukraine ended
+13:44:24 | DEBUG   | fact_checker.sources.rss | France 24: loaded 24 feed item(s), 200 search item(s)
+13:44:24 | DEBUG   | fact_checker.sources.rss | France 24: loading article text score=0.67 url=https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdFJaelFtVGZNdXFYVmdVcXpEbFMtRU5BRUZpcjdGX1BXZ3dObDBsOWZYQTNsanJHTDN1dHIzSGQwcWFDaFVmbjFscXVGemhrWUJqQWFkWDh4U044eFpLbGJLVWZ1XzhsRnEtZEI2WFo5X3BjZFVaN21MSWhsRnN6ZjBRQmhYaVgxU1pEd0JmM3l4SnNlRndLZzFnYVkzRS1WNjIzZ21YSlVBTTNxd3Z6NnR4LXJ6cTY1cTMyV2pCNWxLZw?oc=5
+13:44:24 | DEBUG   | fact_checker.sources.rss | Politico: loaded 30 feed item(s), 200 search item(s)
+13:44:24 | DEBUG   | fact_checker.sources.rss | Politico: loading article text score=0.67 url=https://news.google.com/rss/articles/CBMirAFBVV95cUxQQWF4LUZHai1zdzRoRWhiSWNRanlhRF9sQUdwUXFSLWJDeExRYVhJWURRbmgtQnlsZ3l3d1RRU0xETzlaOHBOYkJscmxSbTZ0NnlVcTBKSlc0a3gzUUdHNWp3VWxnYlRfempvWktQQ0JBLUx3Qk9velliU1lnenpPcEV4eUdCWXlHZk1zdXdMTEJFakY1ZE1pemEzbVo4amxpUlYzMjZiYjZURmtP?oc=5
+13:44:24 | DEBUG   | fact_checker.sources.rss | Euronews: loaded 50 feed item(s), 200 search item(s)
+13:44:24 | DEBUG   | fact_checker.sources.rss | Euronews: loading article text score=0.67 url=https://news.google.com/rss/articles/CBMitAFBVV95cUxQbHlBRUd6ODgySGl6azV0YS13ZHA4djVobWp5anN2YlBFcVdIUVpvYzF6NURBbUdXWnlMNHZFNE11dmtfM2JRSlNDVG1Bdy1FaExfNDM5c3luUjAyYmJNYXE5YXRVNGpFN25PZUdsZGRwR1pwVmFEckNoYm9uTzhReVdob2Voekdhb2o2emtPbnZyWkF4NDh3WmR0cjFhQUdBOXBZenZ0WFdpbnRaZUU3SkdoOTk?oc=5
+13:44:24 | DEBUG   | fact_checker.sources.rss | CBS News: loaded 30 feed item(s), 200 search item(s)
+13:44:24 | DEBUG   | fact_checker.sources.rss | CBS News: loading article text score=0.67 url=https://www.cbsnews.com/news/germany-rearms-war-in-ukraine-threatens-security-us-presses-europe-to-shoulder-defense-60-minutes-transcript/
+13:44:24 | DEBUG   | fact_checker.sources.rss | ABC News: loaded 25 feed item(s), 2 search item(s)
+13:44:24 | INFO    | fact_checker.pipeline | ABC News returned 0 relevant article(s)
+13:44:25 | DEBUG   | fact_checker.sources.rss | NBC News: loaded 25 feed item(s), 200 search item(s)
+13:44:25 | DEBUG   | fact_checker.sources.rss | NBC News: loading article text score=0.67 url=https://news.google.com/rss/articles/CBMimwFBVV95cUxNeWNGTi01RHFiVVlaTl95THR6ckZCTGlGY19yMXl0bVltWWR0RkFaZzVFbl96dXF6b2xrRlYtdnZxcmw2T29HaUFUbHRaUDV4WTRvTjZxUmtLWWZlU3pwXzROdEt2R2o3ZmdkRnRFUTUtSDhseUdieEdsN25KbHVDRTVFQ1dfcUFvVGVtVXVSR1RpSjl4cEhCTUljYw?oc=5
+13:44:25 | DEBUG   | fact_checker.sources.rss | France 24: article text chars=832 title='Self-destructive' Putin loses home support as Ukraine war rages on - Press Review - France 24
+13:44:25 | INFO    | fact_checker.pipeline | France 24 returned 1 relevant article(s)
+13:44:25 | DEBUG   | fact_checker.sources.rss | Politico: article text chars=832 title=Lindsey Graham has a strategy to end Russia's war in Ukraine - Politico
+13:44:25 | INFO    | fact_checker.pipeline | Politico returned 1 relevant article(s)
+13:44:26 | DEBUG   | fact_checker.sources.rss | Euronews: article text chars=832 title=Ukraine reburies remains of divisive nationalist World War II leader - Euronews.com
+13:44:26 | INFO    | fact_checker.pipeline | Euronews returned 1 relevant article(s)
+13:44:26 | DEBUG   | fact_checker.sources.rss | CBS News: article text chars=8000 title=Germany rearms as ongoing Ukraine war shakes sense of security in Europe
+13:44:26 | INFO    | fact_checker.pipeline | CBS News returned 1 relevant article(s)
+13:44:26 | DEBUG   | fact_checker.sources.rss | NBC News: article text chars=832 title=Putin says he thinks Russia-Ukraine war is coming to an end - NBC News
+13:44:26 | INFO    | fact_checker.pipeline | NBC News returned 1 relevant article(s)
+13:44:26 | INFO    | fact_checker.ollama_client | Deterministic semantic filter kept 12/13 article(s)
+13:44:26 | INFO    | fact_checker.ollama_client | Deterministic keep [context 1.00] NPR: Peace talks in Geneva to end Russia's war in Ukraine have ended. What's next? - NPR
+13:44:26 | INFO    | fact_checker.ollama_client | Deterministic keep [context 0.67] CNN: Robots are redefining the war in Ukraine – and forcing Russia onto the back foot - CNN
+13:44:26 | INFO    | fact_checker.ollama_client | Deterministic keep [context 0.67] BBC News: Can the EU find a Russia whisperer to mediate an end to the war in Ukraine? - BBC
+13:44:26 | INFO    | fact_checker.ollama_client | Deterministic keep [context 0.67] The New York Times: How War Reshapes Street Style in Ukraine - The New York Times
+13:44:26 | INFO    | fact_checker.ollama_client | Deterministic keep [context 0.67] The Guardian: Ukraine war briefing: Big drone deal awaits Trump signature, says Zelenskyy - The Guardian
+13:44:26 | INFO    | fact_checker.ollama_client | Deterministic keep [context 0.67] Al Jazeera: Is the war in Ukraine entering a new phase? - Al Jazeera
+13:44:26 | INFO    | fact_checker.ollama_client | Deterministic keep [context 0.67] Associated Press: With a stalemate in Ukraine and discontent at home, Putin seems ready to escalate his war - AP News
+13:44:26 | INFO    | fact_checker.ollama_client | Deterministic keep [context 0.67] DW: Putin offers debt relief to new recruits for Ukraine war
+13:44:26 | INFO    | fact_checker.ollama_client | Deterministic keep [context 0.67] France 24: 'Self-destructive' Putin loses home support as Ukraine war rages on - Press Review - France 24
+13:44:26 | INFO    | fact_checker.ollama_client | Deterministic keep [context 0.67] Politico: Lindsey Graham has a strategy to end Russia's war in Ukraine - Politico
+13:44:26 | INFO    | fact_checker.ollama_client | Deterministic keep [context 0.67] Euronews: Ukraine reburies remains of divisive nationalist World War II leader - Euronews.com
+13:44:26 | INFO    | fact_checker.ollama_client | Deterministic keep [context 0.67] CBS News: Germany rearms as ongoing Ukraine war shakes sense of security in Europe
+13:45:13 | WARNING | fact_checker.ollama_client | Ollama semantic filter unavailable/slow (HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=45)). Using deterministic filter.
+13:45:13 | INFO    | fact_checker.pipeline | Collected 12 source articles. Sending to Ollama.
+13:45:13 | INFO    | fact_checker.ollama_client | Calling Ollama model=gemma:latest url=http://localhost:11434 with 12 article(s)
+13:46:34 | DEBUG   | fact_checker.ollama_client | Raw Ollama response: {
+  "verdict": "mostly_true",
+  "verified_story": "Germany is significantly increasing its military spending and capabilities in response to Russia's invasion of Ukraine, with the country's defense minister warning that Russia could attack the West by the end of the decade.",
+  "confidence": 0.8,
+  "agreed_points": [
+    "Germany is rapidly increasing its defense budget and military spending.",
+    "The German military is working to acquire new drones and other advanced technologies.",
+    "The German government is investing in research and development of innovative technologies such as autonomous insects for reconnaissance missions."
+  ],
+  "disputed_points": [],
+  "missing_context": "Further verification is needed regarding the specific plans and capabilities of Germany's military buildup, as well as the potential impact of these developments on international security dynamics."
+}
+13:46:34 | INFO    | fact_checker.pipeline | Ollama returned verdict=mostly_true confidence=0.80
+13:46:34 | DEBUG   | fact_checker.db | Saving fact into SQLite database: C:\Users\2005s\PycharmProjects\coursework\facts.sqlite3
+13:46:34 | INFO    | fact_checker.pipeline | Saved checked fact to database with id=10
+13:46:34 | INFO    | __main__ | HTTP 127.0.0.1 - "POST /api/check HTTP/1.1" 200 -
+22:33:46 | INFO    | fact_checker.logging_config | Debug logging enabled. Console output is mirrored to C:\Users\2005s\PycharmProjects\coursework\debug.log
+22:33:46 | INFO    | __main__ | Fact checker GUI: http://localhost:8000
+22:33:46 | INFO    | __main__ | Paste a claim in the browser. Every pipeline step will print here.
+22:33:51 | INFO    | __main__ | HTTP 127.0.0.1 - "GET / HTTP/1.1" 200 -
+22:33:51 | INFO    | __main__ | HTTP 127.0.0.1 - "GET /web/styles.css HTTP/1.1" 200 -
+22:33:51 | INFO    | __main__ | HTTP 127.0.0.1 - "GET /web/app.js HTTP/1.1" 200 -
+22:33:51 | INFO    | __main__ | HTTP 127.0.0.1 - "GET /favicon.ico HTTP/1.1" 404 -
+22:34:12 | INFO    | __main__ | POST /api/check received from browser
+22:34:12 | INFO    | __main__ | GUI request: claim='putin is dead' model=gemma:latest per_source_limit=1
+22:34:12 | INFO    | fact_checker.pipeline | Starting fact check: putin is dead
+22:34:12 | INFO    | fact_checker.pipeline | Collecting articles from 15 sources
+22:34:12 | DEBUG   | fact_checker.sources.rss | BBC News: loading feed https://feeds.bbci.co.uk/news/rss.xml
+22:34:12 | DEBUG   | fact_checker.sources.rss | Sky News: loading feed https://feeds.skynews.com/feeds/rss/world.xml
+22:34:12 | DEBUG   | fact_checker.sources.rss | Associated Press: loading feed https://apnews.com/hub/ap-top-news?output=rss
+22:34:12 | DEBUG   | fact_checker.sources.rss | CNN: loading feed http://rss.cnn.com/rss/edition.rss
+22:34:12 | DEBUG   | fact_checker.sources.rss | The New York Times: loading feed https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml
+22:34:12 | DEBUG   | fact_checker.sources.rss | The Guardian: loading feed https://www.theguardian.com/world/rss
+22:34:12 | DEBUG   | fact_checker.sources.rss | Al Jazeera: loading feed https://www.aljazeera.com/xml/rss/all.xml
+22:34:12 | DEBUG   | fact_checker.sources.rss | NPR: loading feed https://feeds.npr.org/1001/rss.xml
+22:34:12 | DEBUG   | fact_checker.sources.rss | CNN: google news search putin is dead
+22:34:12 | DEBUG   | fact_checker.sources.rss | Al Jazeera: google news search putin is dead
+22:34:13 | DEBUG   | fact_checker.sources.rss | Sky News: google news search putin is dead
+22:34:13 | DEBUG   | fact_checker.sources.rss | The Guardian: google news search putin is dead
+22:34:13 | DEBUG   | fact_checker.sources.rss | BBC News: google news search putin is dead
+22:34:13 | DEBUG   | fact_checker.sources.rss | NPR: google news search putin is dead
+22:34:13 | DEBUG   | fact_checker.sources.rss | The New York Times: google news search putin is dead
+22:34:13 | DEBUG   | fact_checker.sources.rss | Associated Press: google news search putin is dead
+22:34:13 | DEBUG   | fact_checker.sources.rss | CNN: google news search "putin is dead"
+22:34:13 | DEBUG   | fact_checker.sources.rss | Sky News: google news search "putin is dead"
+22:34:14 | DEBUG   | fact_checker.sources.rss | Al Jazeera: google news search "putin is dead"
+22:34:14 | DEBUG   | fact_checker.sources.rss | BBC News: google news search "putin is dead"
+22:34:14 | DEBUG   | fact_checker.sources.rss | The Guardian: google news search "putin is dead"
+22:34:14 | DEBUG   | fact_checker.sources.rss | NPR: google news search "putin is dead"
+22:34:14 | DEBUG   | fact_checker.sources.rss | Sky News: google news search "putin dead"
+22:34:14 | DEBUG   | fact_checker.sources.rss | CNN: google news search "putin dead"
+22:34:14 | DEBUG   | fact_checker.sources.rss | The New York Times: google news search "putin is dead"
+22:34:14 | DEBUG   | fact_checker.sources.rss | Associated Press: google news search "putin is dead"
+22:34:14 | DEBUG   | fact_checker.sources.rss | Al Jazeera: google news search "putin dead"
+22:34:15 | DEBUG   | fact_checker.sources.rss | BBC News: google news search "putin dead"
+22:34:15 | DEBUG   | fact_checker.sources.rss | The Guardian: google news search "putin dead"
+22:34:15 | DEBUG   | fact_checker.sources.rss | NPR: google news search "putin dead"
+22:34:15 | DEBUG   | fact_checker.sources.rss | Sky News: google news search "putin died"
+22:34:15 | DEBUG   | fact_checker.sources.rss | CNN: google news search "putin died"
+22:34:15 | DEBUG   | fact_checker.sources.rss | Associated Press: google news search "putin dead"
+22:34:15 | DEBUG   | fact_checker.sources.rss | Al Jazeera: google news search "putin died"
+22:34:15 | DEBUG   | fact_checker.sources.rss | The New York Times: google news search "putin dead"
+22:34:15 | DEBUG   | fact_checker.sources.rss | BBC News: google news search "putin died"
+22:34:16 | DEBUG   | fact_checker.sources.rss | The Guardian: google news search "putin died"
+22:34:16 | DEBUG   | fact_checker.sources.rss | NPR: google news search "putin died"
+22:34:16 | DEBUG   | fact_checker.sources.rss | Sky News: google news search "putin death"
+22:34:16 | DEBUG   | fact_checker.sources.rss | CNN: google news search "putin death"
+22:34:16 | DEBUG   | fact_checker.sources.rss | Associated Press: google news search "putin died"
+22:34:16 | DEBUG   | fact_checker.sources.rss | Al Jazeera: google news search "putin death"
+22:34:16 | DEBUG   | fact_checker.sources.rss | The New York Times: google news search "putin died"
+22:34:16 | DEBUG   | fact_checker.sources.rss | BBC News: google news search "putin death"
+22:34:16 | DEBUG   | fact_checker.sources.rss | The Guardian: google news search "putin death"
+22:34:17 | DEBUG   | fact_checker.sources.rss | Sky News: google news search "putin death rumors"
+22:34:17 | DEBUG   | fact_checker.sources.rss | CNN: google news search "putin death rumors"
+22:34:17 | DEBUG   | fact_checker.sources.rss | NPR: google news search "putin death"
+22:34:17 | DEBUG   | fact_checker.sources.rss | Al Jazeera: google news search "putin death rumors"
+22:34:17 | DEBUG   | fact_checker.sources.rss | Associated Press: google news search "putin death"
+22:34:17 | DEBUG   | fact_checker.sources.rss | The New York Times: google news search "putin death"
+22:34:17 | DEBUG   | fact_checker.sources.rss | BBC News: google news search "putin death rumors"
+22:34:17 | DEBUG   | fact_checker.sources.rss | The Guardian: google news search "putin death rumors"
+22:34:18 | DEBUG   | fact_checker.sources.rss | CNN: google news search "putin death hoax"
+22:34:18 | DEBUG   | fact_checker.sources.rss | Sky News: google news search "putin death hoax"
+22:34:18 | DEBUG   | fact_checker.sources.rss | NPR: google news search "putin death rumors"
+22:34:18 | DEBUG   | fact_checker.sources.rss | Al Jazeera: google news search "putin death hoax"
+22:34:18 | DEBUG   | fact_checker.sources.rss | Associated Press: google news search "putin death rumors"
+22:34:18 | DEBUG   | fact_checker.sources.rss | The New York Times: google news search "putin death rumors"
+22:34:19 | DEBUG   | fact_checker.sources.rss | The Guardian: google news search "putin death hoax"
+22:34:19 | DEBUG   | fact_checker.sources.rss | BBC News: google news search "putin death hoax"
+22:34:19 | DEBUG   | fact_checker.sources.rss | Sky News: google news search "is putin alive"
+22:34:19 | DEBUG   | fact_checker.sources.rss | CNN: google news search "is putin alive"
+22:34:19 | DEBUG   | fact_checker.sources.rss | NPR: google news search "putin death hoax"
+22:34:19 | DEBUG   | fact_checker.sources.rss | Al Jazeera: google news search "is putin alive"
+22:34:19 | DEBUG   | fact_checker.sources.rss | Associated Press: google news search "putin death hoax"
+22:34:19 | DEBUG   | fact_checker.sources.rss | The New York Times: google news search "putin death hoax"
+22:34:19 | DEBUG   | fact_checker.sources.rss | BBC News: google news search "is putin alive"
+22:34:19 | DEBUG   | fact_checker.sources.rss | Sky News: loaded 10 feed item(s), 0 search item(s)
+22:34:19 | DEBUG   | fact_checker.sources.rss | DW: loading feed https://rss.dw.com/xml/rss-en-all
+22:34:19 | INFO    | fact_checker.pipeline | Sky News returned 0 relevant article(s)
+22:34:20 | DEBUG   | fact_checker.sources.rss | The Guardian: google news search "is putin alive"
+22:34:20 | DEBUG   | fact_checker.sources.rss | CNN: loaded 50 feed item(s), 103 search item(s)
+22:34:20 | DEBUG   | fact_checker.sources.rss | France 24: loading feed https://www.france24.com/en/rss
+22:34:20 | INFO    | fact_checker.pipeline | CNN returned 0 relevant article(s)
+22:34:20 | DEBUG   | fact_checker.sources.rss | NPR: google news search "is putin alive"
+22:34:20 | DEBUG   | fact_checker.sources.rss | Al Jazeera: loaded 25 feed item(s), 109 search item(s)
+22:34:20 | DEBUG   | fact_checker.sources.rss | Euronews: loading feed https://www.euronews.com/rss?level=theme&name=news
+22:34:20 | INFO    | fact_checker.pipeline | Al Jazeera returned 0 relevant article(s)
+22:34:20 | DEBUG   | fact_checker.sources.rss | Associated Press: google news search "is putin alive"
+22:34:20 | DEBUG   | fact_checker.sources.rss | The New York Times: google news search "is putin alive"
+22:34:20 | DEBUG   | fact_checker.sources.rss | DW: google news search putin is dead
+22:34:20 | DEBUG   | fact_checker.sources.rss | BBC News: loaded 34 feed item(s), 110 search item(s)
+22:34:20 | DEBUG   | fact_checker.sources.rss | Politico: loading feed https://rss.politico.com/politics-news.xml
+22:34:20 | INFO    | fact_checker.pipeline | BBC News returned 0 relevant article(s)
+22:34:21 | DEBUG   | fact_checker.sources.rss | The Guardian: loaded 45 feed item(s), 120 search item(s)
+22:34:21 | DEBUG   | fact_checker.sources.rss | CBS News: loading feed https://www.cbsnews.com/latest/rss/main
+22:34:21 | INFO    | fact_checker.pipeline | The Guardian returned 0 relevant article(s)
+22:34:21 | DEBUG   | fact_checker.sources.rss | France 24: google news search putin is dead
+22:34:21 | DEBUG   | fact_checker.sources.rss | NPR: loaded 10 feed item(s), 101 search item(s)
+22:34:21 | DEBUG   | fact_checker.sources.rss | NPR: loading article text score=0.07 url=https://news.google.com/rss/articles/CBMikwFBVV95cUxON0oyNm8zTHo1Rll3dkJlWXVPZ2V4X1p1cTB1UHNVR3d1WWdyUUlHWmx0bnd0bjhLQnZvZ29ZQ0c1MFB4YmRJUFRtWWNwZG5yTTEyb29jdGFuLUl0a2lPcGVrVXVyQ3d0ZFRYOGhYckVTVkZ3ZDdaOTE2WWFfS05pZ2NGSnVka3BlVW85Zl9LVGxqZzA?oc=5
+22:34:21 | DEBUG   | fact_checker.sources.rss | Associated Press: loaded 0 feed item(s), 101 search item(s)
+22:34:21 | DEBUG   | fact_checker.sources.rss | Associated Press: loading article text score=1.00 url=https://news.google.com/rss/articles/CBMirwFBVV95cUxNamFRV3o1c2h3d2VZUWpKb0NPQldjdWJuRVU5SFFxY2RNLS0tbm5XcVhreDd1YmstbEdBaGo2U1d1dUpTTWw0OTFuU2w4eUdMNGlLZW1BaGNXbHlTb0ZQeWNHV3BIbjlaNjBybmpRVjdEWEQyR0l1REJkNEk0R0JGNGNVV3NhbkZZVEVzTk8wTjBIdjlVck1fbmZrcDdYSjd0MVF3V2JsVVJEbGV3cnpV?oc=5
+22:34:21 | DEBUG   | fact_checker.sources.rss | Euronews: google news search putin is dead
+22:34:21 | DEBUG   | fact_checker.sources.rss | The New York Times: loaded 20 feed item(s), 115 search item(s)
+22:34:21 | DEBUG   | fact_checker.sources.rss | ABC News: loading feed https://abcnews.go.com/abcnews/topstories
+22:34:21 | INFO    | fact_checker.pipeline | The New York Times returned 0 relevant article(s)
+22:34:22 | DEBUG   | fact_checker.sources.rss | Politico: google news search putin is dead
+22:34:22 | DEBUG   | fact_checker.sources.rss | CBS News: google news search putin is dead
+22:34:22 | DEBUG   | fact_checker.sources.rss | DW: google news search "putin is dead"
+22:34:22 | DEBUG   | fact_checker.sources.rss | France 24: google news search "putin is dead"
+22:34:23 | DEBUG   | fact_checker.sources.rss | Euronews: google news search "putin is dead"
+22:34:23 | DEBUG   | fact_checker.sources.rss | DW: google news search "putin dead"
+22:34:23 | DEBUG   | fact_checker.sources.rss | France 24: google news search "putin dead"
+22:34:23 | DEBUG   | fact_checker.sources.rss | Associated Press: article text chars=832 title=Donald Trump again compares his criminal indictments to imprisonment and death of Putin's top rival - AP News
+22:34:23 | DEBUG   | fact_checker.sources.rss | NBC News: loading feed https://feeds.nbcnews.com/nbcnews/public/news
+22:34:23 | INFO    | fact_checker.pipeline | Associated Press returned 1 relevant article(s)
+22:34:23 | DEBUG   | fact_checker.sources.rss | Politico: google news search "putin is dead"
+22:34:23 | DEBUG   | fact_checker.sources.rss | CBS News: google news search "putin is dead"
+22:34:23 | DEBUG   | fact_checker.sources.rss | ABC News: google news search putin is dead
+22:34:23 | DEBUG   | fact_checker.sources.rss | NPR: article text chars=832 title=Trump is open to meeting with Putin for peace talks without Zelenskyy - NPR
+22:34:23 | INFO    | fact_checker.pipeline | NPR returned 1 relevant article(s)
+22:34:24 | DEBUG   | fact_checker.sources.rss | Euronews: google news search "putin dead"
+22:34:24 | DEBUG   | fact_checker.sources.rss | DW: google news search "putin died"
+22:34:24 | DEBUG   | fact_checker.sources.rss | NBC News: google news search putin is dead
+22:34:24 | DEBUG   | fact_checker.sources.rss | Politico: google news search "putin dead"
+22:34:24 | DEBUG   | fact_checker.sources.rss | CBS News: google news search "putin dead"
+22:34:24 | DEBUG   | fact_checker.sources.rss | France 24: google news search "putin died"
+22:34:25 | DEBUG   | fact_checker.sources.rss | Euronews: google news search "putin died"
+22:34:25 | DEBUG   | fact_checker.sources.rss | ABC News: google news search "putin is dead"
+22:34:25 | DEBUG   | fact_checker.sources.rss | DW: google news search "putin death"
+22:34:25 | DEBUG   | fact_checker.sources.rss | Politico: google news search "putin died"
+22:34:26 | DEBUG   | fact_checker.sources.rss | France 24: google news search "putin death"
+22:34:26 | DEBUG   | fact_checker.sources.rss | CBS News: google news search "putin died"
+22:34:26 | DEBUG   | fact_checker.sources.rss | Euronews: google news search "putin death"
+22:34:26 | DEBUG   | fact_checker.sources.rss | NBC News: google news search "putin is dead"
+22:34:26 | DEBUG   | fact_checker.sources.rss | ABC News: google news search "putin dead"
+22:34:26 | DEBUG   | fact_checker.sources.rss | DW: google news search "putin death rumors"
+22:34:26 | DEBUG   | fact_checker.sources.rss | Politico: google news search "putin death"
+22:34:27 | DEBUG   | fact_checker.sources.rss | France 24: google news search "putin death rumors"
+22:34:27 | DEBUG   | fact_checker.sources.rss | Euronews: google news search "putin death rumors"
+22:34:27 | DEBUG   | fact_checker.sources.rss | CBS News: google news search "putin death"
+22:34:27 | DEBUG   | fact_checker.sources.rss | NBC News: google news search "putin dead"
+22:34:27 | DEBUG   | fact_checker.sources.rss | ABC News: google news search "putin died"
+22:34:27 | DEBUG   | fact_checker.sources.rss | DW: google news search "putin death hoax"
+22:34:27 | DEBUG   | fact_checker.sources.rss | Politico: google news search "putin death rumors"
+22:34:27 | DEBUG   | fact_checker.sources.rss | France 24: google news search "putin death hoax"
+22:34:27 | DEBUG   | fact_checker.sources.rss | CBS News: google news search "putin death rumors"
+22:34:27 | DEBUG   | fact_checker.sources.rss | Euronews: google news search "putin death hoax"
+22:34:27 | DEBUG   | fact_checker.sources.rss | NBC News: google news search "putin died"
+22:34:28 | DEBUG   | fact_checker.sources.rss | DW: google news search "is putin alive"
+22:34:28 | DEBUG   | fact_checker.sources.rss | ABC News: google news search "putin death"
+22:34:28 | DEBUG   | fact_checker.sources.rss | Politico: google news search "putin death hoax"
+22:34:28 | DEBUG   | fact_checker.sources.rss | Euronews: google news search "is putin alive"
+22:34:28 | DEBUG   | fact_checker.sources.rss | NBC News: google news search "putin death"
+22:34:28 | DEBUG   | fact_checker.sources.rss | CBS News: google news search "putin death hoax"
+22:34:28 | DEBUG   | fact_checker.sources.rss | France 24: google news search "is putin alive"
+22:34:28 | DEBUG   | fact_checker.sources.rss | DW: loaded 140 feed item(s), 111 search item(s)
+22:34:28 | DEBUG   | fact_checker.sources.rss | DW: loading article text score=0.07 url=https://www.dw.com/en/how-china-became-russia-s-economic-lifeline/a-77193402?maca=en-rss-en-all-1573-xml-mrss
+22:34:28 | DEBUG   | fact_checker.sources.rss | ABC News: google news search "putin death rumors"
+22:34:28 | DEBUG   | fact_checker.sources.rss | Politico: google news search "is putin alive"
+22:34:29 | DEBUG   | fact_checker.sources.rss | NBC News: google news search "putin death rumors"
+22:34:29 | DEBUG   | fact_checker.sources.rss | Euronews: loaded 50 feed item(s), 111 search item(s)
+22:34:29 | INFO    | fact_checker.pipeline | Euronews returned 0 relevant article(s)
+22:34:29 | DEBUG   | fact_checker.sources.rss | CBS News: google news search "is putin alive"
+22:34:29 | DEBUG   | fact_checker.sources.rss | France 24: loaded 23 feed item(s), 105 search item(s)
+22:34:29 | DEBUG   | fact_checker.sources.rss | France 24: loading article text score=0.07 url=https://news.google.com/rss/articles/CBMikwFBVV95cUxQRFFWNnhGRWM0d3FPY1hTWUNNYnFsTTVlT0hJb1VlNmxrSXVCVGxqTEkzVGtuUzlLaFEtNi1XV3JaWVJGNDVJeWdDd1ZhUEFWZExSeTFUS0RpU0NPanZGYXZpR0VQajBNaHRhalB5am9jcW5pN2hNTHA1aHQweDdvN0RFSnU0RW1RTzFlVGdieml1ZlU?oc=5
+22:34:29 | DEBUG   | fact_checker.sources.rss | ABC News: google news search "putin death hoax"
+22:34:29 | DEBUG   | fact_checker.sources.rss | Politico: loaded 30 feed item(s), 106 search item(s)
+22:34:29 | DEBUG   | fact_checker.sources.rss | Politico: loading article text score=0.07 url=https://news.google.com/rss/articles/CBMirwFBVV95cUxNZXpPRWkyMDF6cDdfRDhmbzZUZUZhZ2FlbGhwQzRlSERvTzBCVjBMN3R3RzQ4WEF1MzBKSzFqZm8xZDJnMWczNHdLbnA5Q0NpODNDWDZHaGluTERyVGwwakpHT19JWTZSbVZJcEZHZmNhUm1XZTFZcnM3YjdHN3JaTFZSRGEtZXJrcU56YV9NRUlfYkdKYXdUU0lJVktncEhzTFhxd09RNHJhRnBZaWdr?oc=5
+22:34:29 | DEBUG   | fact_checker.sources.rss | DW: article text chars=6002 title=How China became Russia's economic lifeline
+22:34:29 | INFO    | fact_checker.pipeline | DW returned 1 relevant article(s)
+22:34:30 | DEBUG   | fact_checker.sources.rss | CBS News: loaded 30 feed item(s), 105 search item(s)
+22:34:30 | DEBUG   | fact_checker.sources.rss | CBS News: loading article text score=0.07 url=https://news.google.com/rss/articles/CBMifkFVX3lxTE56QVNBcnJhc2xzY0JVaDJVb2ZiX21FWmkwSFQ4ZGJqLWdvZ2dwc1EyWFhsb2o1WEFidjVEdndmc25CYi1PeWZBWnVac2syY3RZeTNFTXBsX25MN3ByWTdxQm9qU2dwMWFrWFUzTFF0Y2ZtNHg5eWc5UXFoLTdmUdIBgwFBVV95cUxQVDliT2dxSmRSYlk5SGk2ZVFKbkFqNElscFJYbXZnWWJmbjhmaFpmci12b1hjS1lqa0VYU3ZQVXhDeWhyNHJJYzl4QnhrbmltdTlocmg1WGpFZGp0NEJSaGN0QWZmMERHWGJ6aFEtVEJBWkV0d1Y2ZXRqVzVNQXhrQndmdw?oc=5
+22:34:30 | DEBUG   | fact_checker.sources.rss | NBC News: google news search "putin death hoax"
+22:34:30 | DEBUG   | fact_checker.sources.rss | ABC News: google news search "is putin alive"
+22:34:31 | DEBUG   | fact_checker.sources.rss | France 24: article text chars=832 title=Falsehoods swirl around Trump-Putin summit - France 24
+22:34:31 | INFO    | fact_checker.pipeline | France 24 returned 1 relevant article(s)
+22:34:31 | DEBUG   | fact_checker.sources.rss | NBC News: google news search "is putin alive"
+22:34:31 | DEBUG   | fact_checker.sources.rss | Politico: article text chars=832 title=Playbook: What comes next after the Trump-Putin summit - Politico
+22:34:31 | INFO    | fact_checker.pipeline | Politico returned 1 relevant article(s)
+22:34:31 | DEBUG   | fact_checker.sources.rss | ABC News: loaded 25 feed item(s), 2 search item(s)
+22:34:31 | INFO    | fact_checker.pipeline | ABC News returned 0 relevant article(s)
+22:34:31 | DEBUG   | fact_checker.sources.rss | CBS News: article text chars=832 title=Zelenskyy says Trump-Putin summit will achieve nothing, vows Ukraine will not give up land - CBS News
+22:34:31 | INFO    | fact_checker.pipeline | CBS News returned 1 relevant article(s)
+22:34:31 | DEBUG   | fact_checker.sources.rss | NBC News: loaded 25 feed item(s), 103 search item(s)
+22:34:31 | INFO    | fact_checker.pipeline | NBC News returned 0 relevant article(s)
+22:34:31 | INFO    | fact_checker.ollama_client | Deterministic semantic filter kept 6/6 article(s)
+22:34:31 | INFO    | fact_checker.ollama_client | Deterministic keep [supports 1.00] Associated Press: Donald Trump again compares his criminal indictments to imprisonment and death of Putin's top rival - AP News
+22:34:31 | INFO    | fact_checker.ollama_client | Deterministic keep [refutes 0.90] NPR: Trump is open to meeting with Putin for peace talks without Zelenskyy - NPR
+22:34:31 | INFO    | fact_checker.ollama_client | Deterministic keep [refutes 0.90] DW: How China became Russia's economic lifeline
+22:34:31 | INFO    | fact_checker.ollama_client | Deterministic keep [refutes 0.90] France 24: Falsehoods swirl around Trump-Putin summit - France 24
+22:34:31 | INFO    | fact_checker.ollama_client | Deterministic keep [refutes 0.90] Politico: Playbook: What comes next after the Trump-Putin summit - Politico
+22:34:31 | INFO    | fact_checker.ollama_client | Deterministic keep [refutes 0.90] CBS News: Zelenskyy says Trump-Putin summit will achieve nothing, vows Ukraine will not give up land - CBS News
+22:35:18 | WARNING | fact_checker.ollama_client | Ollama semantic filter unavailable/slow (HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=45)). Using deterministic filter.
+22:35:18 | INFO    | fact_checker.pipeline | Collected 6 source articles. Sending to Ollama.
+22:35:18 | INFO    | fact_checker.ollama_client | Calling Ollama model=gemma:latest url=http://localhost:11434 with 6 article(s)
+22:36:03 | DEBUG   | fact_checker.ollama_client | Raw Ollama response: {
+  "verdict": "false",
+  "verified_story": "The provided sources do not support the claim that Putin is dead.",
+  "confidence": 0.9,
+  "agreed_points": [],
+  "disputed_points": [],
+  "missing_context": "The sources referenced primarily address the potential summit between Trump and Putin, rather than Putin's death."
+}
+22:36:03 | INFO    | fact_checker.pipeline | Ollama returned verdict=false confidence=0.90
+22:36:03 | DEBUG   | fact_checker.db | Saving fact into SQLite database: C:\Users\2005s\PycharmProjects\coursework\facts.sqlite3
+22:36:03 | INFO    | fact_checker.pipeline | Saved checked fact to database with id=11
+22:36:03 | INFO    | __main__ | HTTP 127.0.0.1 - "POST /api/check HTTP/1.1" 200 -
+20:25:51 | INFO    | fact_checker.logging_config | Debug logging enabled. Console output is mirrored to C:\Users\2005s\PycharmProjects\coursework\debug.log
+20:25:51 | INFO    | __main__ | Fact checker GUI: http://localhost:8000
+20:25:51 | INFO    | __main__ | Paste a claim in the browser. Every pipeline step will print here.
+20:25:54 | INFO    | __main__ | HTTP 127.0.0.1 - "GET / HTTP/1.1" 200 -
+20:25:54 | INFO    | __main__ | HTTP 127.0.0.1 - "GET /web/styles.css HTTP/1.1" 200 -
+20:25:54 | INFO    | __main__ | HTTP 127.0.0.1 - "GET /web/app.js HTTP/1.1" 200 -
+20:25:54 | INFO    | __main__ | HTTP 127.0.0.1 - "GET /favicon.ico HTTP/1.1" 404 -
+20:26:30 | INFO    | __main__ | POST /api/check received from browser
+20:26:30 | INFO    | __main__ | GUI request: claim='ukrainian war is ended' model=gemma:latest per_source_limit=1
+20:26:30 | INFO    | fact_checker.pipeline | Starting fact check: ukrainian war is ended
+20:26:30 | INFO    | fact_checker.pipeline | Collecting articles from 15 sources
+20:26:30 | DEBUG   | fact_checker.sources.rss | BBC News: loading feed https://feeds.bbci.co.uk/news/rss.xml
+20:26:30 | DEBUG   | fact_checker.sources.rss | Sky News: loading feed https://feeds.skynews.com/feeds/rss/world.xml
+20:26:30 | DEBUG   | fact_checker.sources.rss | Associated Press: loading feed https://apnews.com/hub/ap-top-news?output=rss
+20:26:30 | DEBUG   | fact_checker.sources.rss | CNN: loading feed http://rss.cnn.com/rss/edition.rss
+20:26:30 | DEBUG   | fact_checker.sources.rss | The New York Times: loading feed https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml
+20:26:30 | DEBUG   | fact_checker.sources.rss | The Guardian: loading feed https://www.theguardian.com/world/rss
+20:26:30 | DEBUG   | fact_checker.sources.rss | Al Jazeera: loading feed https://www.aljazeera.com/xml/rss/all.xml
+20:26:30 | DEBUG   | fact_checker.sources.rss | NPR: loading feed https://feeds.npr.org/1001/rss.xml
+20:26:30 | DEBUG   | fact_checker.sources.rss | CNN: google news search ukrainian war is ended
+20:26:31 | DEBUG   | fact_checker.sources.rss | NPR: google news search ukrainian war is ended
+20:26:31 | DEBUG   | fact_checker.sources.rss | Al Jazeera: google news search ukrainian war is ended
+20:26:31 | DEBUG   | fact_checker.sources.rss | BBC News: google news search ukrainian war is ended
+20:26:31 | DEBUG   | fact_checker.sources.rss | The New York Times: google news search ukrainian war is ended
+20:26:31 | DEBUG   | fact_checker.sources.rss | Sky News: google news search ukrainian war is ended
+20:26:31 | DEBUG   | fact_checker.sources.rss | The Guardian: google news search ukrainian war is ended
+20:26:33 | DEBUG   | fact_checker.sources.rss | Sky News: google news search ukrainian war ended
+20:26:33 | DEBUG   | fact_checker.sources.rss | CNN: google news search ukrainian war ended
+20:26:33 | DEBUG   | fact_checker.sources.rss | Associated Press: google news search ukrainian war is ended
+20:26:33 | DEBUG   | fact_checker.sources.rss | BBC News: google news search ukrainian war ended
+20:26:33 | DEBUG   | fact_checker.sources.rss | NPR: google news search ukrainian war ended
+20:26:33 | DEBUG   | fact_checker.sources.rss | Al Jazeera: google news search ukrainian war ended
+20:26:33 | DEBUG   | fact_checker.sources.rss | The New York Times: google news search ukrainian war ended
+20:26:33 | DEBUG   | fact_checker.sources.rss | The Guardian: google news search ukrainian war ended
+20:26:34 | DEBUG   | fact_checker.sources.rss | Sky News: loaded 6 feed item(s), 0 search item(s)
+20:26:34 | DEBUG   | fact_checker.sources.rss | DW: loading feed https://rss.dw.com/xml/rss-en-all
+20:26:34 | INFO    | fact_checker.pipeline | Sky News returned 0 relevant article(s)
+20:26:34 | DEBUG   | fact_checker.sources.rss | CNN: loaded 50 feed item(s), 200 search item(s)
+20:26:34 | DEBUG   | fact_checker.sources.rss | France 24: loading feed https://www.france24.com/en/rss
+20:26:34 | INFO    | fact_checker.pipeline | CNN returned 0 relevant article(s)
+20:26:35 | DEBUG   | fact_checker.sources.rss | NPR: loaded 10 feed item(s), 200 search item(s)
+20:26:35 | DEBUG   | fact_checker.sources.rss | NPR: loading article text score=0.67 url=https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTmVtQVUwMGt0NHpXMDlER3NmcERsVVBkbTJGX0IwckRQbWtkN2NKR0xvZENtMzV6UllqMUR5b2FsTnZfcmtKb3ZPTFY5LTk4WmlIMnc3U1IwSXBWU2k3M09EdXZJdFN6YnBCc1NHdThra1lLREV6VWJFeklnM3E2QXZ1Q0xuRVdETHJxck9jckt6djl4TzN1MndydG11YVpuZjc4bk9UZ2tWc3dWVDJHd0Z0RjJBU1dEb2tyNURnU3Nsdw?oc=5
+20:26:35 | DEBUG   | fact_checker.sources.rss | BBC News: loaded 35 feed item(s), 200 search item(s)
+20:26:35 | DEBUG   | fact_checker.sources.rss | Euronews: loading feed https://www.euronews.com/rss?level=theme&name=news
+20:26:35 | INFO    | fact_checker.pipeline | BBC News returned 0 relevant article(s)
+20:26:35 | DEBUG   | fact_checker.sources.rss | The New York Times: loaded 17 feed item(s), 200 search item(s)
+20:26:35 | DEBUG   | fact_checker.sources.rss | Politico: loading feed https://rss.politico.com/politics-news.xml
+20:26:35 | INFO    | fact_checker.pipeline | The New York Times returned 0 relevant article(s)
+20:26:35 | DEBUG   | fact_checker.sources.rss | Associated Press: google news search ukrainian war ended
+20:26:35 | DEBUG   | fact_checker.sources.rss | Al Jazeera: loaded 25 feed item(s), 200 search item(s)
+20:26:35 | DEBUG   | fact_checker.sources.rss | CBS News: loading feed https://www.cbsnews.com/latest/rss/main
+20:26:35 | INFO    | fact_checker.pipeline | Al Jazeera returned 0 relevant article(s)
+20:26:35 | DEBUG   | fact_checker.sources.rss | The Guardian: loaded 45 feed item(s), 200 search item(s)
+20:26:35 | INFO    | fact_checker.pipeline | The Guardian returned 0 relevant article(s)
+20:26:35 | DEBUG   | fact_checker.sources.rss | ABC News: loading feed https://abcnews.go.com/abcnews/topstories
+20:26:36 | DEBUG   | fact_checker.sources.rss | DW: google news search ukrainian war is ended
+20:26:36 | DEBUG   | fact_checker.sources.rss | France 24: google news search ukrainian war is ended
+20:26:36 | DEBUG   | fact_checker.sources.rss | Politico: google news search ukrainian war is ended
+20:26:36 | DEBUG   | fact_checker.sources.rss | CBS News: google news search ukrainian war is ended
+20:26:36 | DEBUG   | fact_checker.sources.rss | Euronews: google news search ukrainian war is ended
+20:26:37 | DEBUG   | fact_checker.sources.rss | Associated Press: loaded 0 feed item(s), 200 search item(s)
+20:26:37 | DEBUG   | fact_checker.sources.rss | NBC News: loading feed https://feeds.nbcnews.com/nbcnews/public/news
+20:26:37 | INFO    | fact_checker.pipeline | Associated Press returned 0 relevant article(s)
+20:26:38 | DEBUG   | fact_checker.sources.rss | Politico: google news search ukrainian war ended
+20:26:38 | DEBUG   | fact_checker.sources.rss | DW: google news search ukrainian war ended
+20:26:38 | DEBUG   | fact_checker.sources.rss | France 24: google news search ukrainian war ended
+20:26:38 | DEBUG   | fact_checker.sources.rss | ABC News: google news search ukrainian war is ended
+20:26:38 | DEBUG   | fact_checker.sources.rss | NPR: article text chars=832 title=Ukrainian president says US set June deadline for Russia and Ukraine to end war - NPR
+20:26:38 | INFO    | fact_checker.pipeline | NPR returned 1 relevant article(s)
+20:26:38 | DEBUG   | fact_checker.sources.rss | NBC News: google news search ukrainian war is ended
+20:26:38 | DEBUG   | fact_checker.sources.rss | CBS News: google news search ukrainian war ended
+20:26:39 | DEBUG   | fact_checker.sources.rss | Euronews: google news search ukrainian war ended
+20:26:39 | DEBUG   | fact_checker.sources.rss | ABC News: google news search ukrainian war ended
+20:26:39 | DEBUG   | fact_checker.sources.rss | Politico: loaded 30 feed item(s), 200 search item(s)
+20:26:39 | DEBUG   | fact_checker.sources.rss | Politico: loading article text score=0.67 url=https://news.google.com/rss/articles/CBMinAFBVV95cUxQQ3kwb0htQ0pVRE1xT0MzYjNXR05FZS1id1dHc0NwZVVmSkNJZWd5TWprdkFXRG5pWU5sZkdVRUo4M2lhZFdlWjByQ2FSRHVBdFd5S09ldUlMV2x3X1BJRmg2ZmFNOVJhcURUelgtMGFiQTZjV3FDWHFkUWd0cE85YlhfWTRNOXJWbnRHZzhHVGlKbmxiTVU4ellrVUM?oc=5
+20:26:40 | DEBUG   | fact_checker.sources.rss | France 24: loaded 24 feed item(s), 200 search item(s)
+20:26:40 | DEBUG   | fact_checker.sources.rss | France 24: loading article text score=0.67 url=https://www.france24.com/en/ukraine-s-attack-on-saint-petersburg-brings-war-back-to-russia
+20:26:40 | DEBUG   | fact_checker.sources.rss | DW: loaded 142 feed item(s), 200 search item(s)
+20:26:40 | INFO    | fact_checker.pipeline | DW returned 0 relevant article(s)
+20:26:40 | DEBUG   | fact_checker.sources.rss | NBC News: google news search ukrainian war ended
+20:26:40 | DEBUG   | fact_checker.sources.rss | CBS News: loaded 30 feed item(s), 200 search item(s)
+20:26:40 | DEBUG   | fact_checker.sources.rss | CBS News: loading article text score=0.67 url=https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUEZ3Uk11cDdvYXdEcWdGSzZzZ3BwVjFmcDVkdzFuU1BVSVJQb3BicTdsU0VGZFlXU05BS2hjRFZZUHFScFB0TUhuc3NGUWo4U0oyUzFGS3VJb1Zlalp4UGdyWDdLT0xNQ05WU0FHNE5SVzhGcnBZYk5kMzNwOTg0emVfWTdGVHJzY3pING54Vzhxd1VpaUJxckRVenZSUHZ0cFVZYlVya0JGQnlZQkxST0YyV01LNGNlZUVYenFTb1J2bUE?oc=5
+20:26:40 | DEBUG   | fact_checker.sources.rss | ABC News: loaded 25 feed item(s), 10 search item(s)
+20:26:40 | INFO    | fact_checker.pipeline | ABC News returned 0 relevant article(s)
+20:26:40 | DEBUG   | fact_checker.sources.rss | Euronews: loaded 50 feed item(s), 200 search item(s)
+20:26:40 | INFO    | fact_checker.pipeline | Euronews returned 0 relevant article(s)
+20:26:41 | DEBUG   | fact_checker.sources.rss | France 24: article text request failed for https://www.france24.com/en/ukraine-s-attack-on-saint-petersburg-brings-war-back-to-russia
+20:26:41 | DEBUG   | fact_checker.sources.rss | France 24: article text chars=0 title=Ukraine's attack on Saint Petersburg 'brings war back to Russia'
+20:26:41 | INFO    | fact_checker.pipeline | France 24 returned 1 relevant article(s)
+20:26:41 | DEBUG   | fact_checker.sources.rss | NBC News: loaded 25 feed item(s), 200 search item(s)
+20:26:41 | DEBUG   | fact_checker.sources.rss | NBC News: loading article text score=0.67 url=https://www.today.com/video/ukraine-hits-st-petersburg-as-putin-s-davos-gets-underway-264420933782
+20:26:42 | DEBUG   | fact_checker.sources.rss | Politico: article text chars=832 title=Ukrainian concessions ‘the only way’ to end Russia’s war, Rubio says - Politico
+20:26:42 | INFO    | fact_checker.pipeline | Politico returned 1 relevant article(s)
+20:26:43 | DEBUG   | fact_checker.sources.rss | CBS News: article text chars=832 title=Breaking down Zelenskyy's claims that Russia kidnaps Ukrainian children and trains them for war - CBS News
+20:26:43 | INFO    | fact_checker.pipeline | CBS News returned 1 relevant article(s)
+20:26:43 | DEBUG   | fact_checker.sources.rss | NBC News: article text chars=352 title=Ukraine Hits St. Petersburg With Massive Wave of Drones
+20:26:43 | INFO    | fact_checker.pipeline | NBC News returned 1 relevant article(s)
+20:26:45 | WARNING | fact_checker.ollama_client | Embedding model 'nomic-embed-text' unavailable (404 Client Error: Not Found for url: http://localhost:11434/api/embed). Falling back to keyword relevance. Run `ollama pull nomic-embed-text` to enable semantic matching.
+20:26:45 | INFO    | fact_checker.ollama_client | Deterministic semantic filter kept 5/5 article(s)
+20:26:45 | INFO    | fact_checker.ollama_client | Deterministic keep [context 0.67] NPR: Ukrainian president says US set June deadline for Russia and Ukraine to end war - NPR
+20:26:45 | INFO    | fact_checker.ollama_client | Deterministic keep [context 0.67] France 24: Ukraine's attack on Saint Petersburg 'brings war back to Russia'
+20:26:45 | INFO    | fact_checker.ollama_client | Deterministic keep [context 0.67] Politico: Ukrainian concessions ‘the only way’ to end Russia’s war, Rubio says - Politico
+20:26:45 | INFO    | fact_checker.ollama_client | Deterministic keep [context 0.67] CBS News: Breaking down Zelenskyy's claims that Russia kidnaps Ukrainian children and trains them for war - CBS News
+20:26:45 | INFO    | fact_checker.ollama_client | Deterministic keep [context 0.67] NBC News: Ukraine Hits St. Petersburg With Massive Wave of Drones
+20:27:32 | WARNING | fact_checker.ollama_client | Ollama semantic filter unavailable/slow (HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=45)). Using deterministic filter.
+20:27:32 | INFO    | fact_checker.pipeline | Collected 5 source articles. Sending to Ollama.
+20:27:32 | INFO    | fact_checker.ollama_client | Calling Ollama model=gemma:latest url=http://localhost:11434 with 5 article(s)
+20:28:21 | DEBUG   | fact_checker.ollama_client | Raw Ollama response: {
+  "verdict": "mostly_false",
+  "verified_story": "Multiple sources report that the Ukrainian war is ongoing as of June 2026, contradicting the claim that it has ended.",
+  "confidence": 0.7,
+  "agreed_points": [
+    "Sources 1, 3, and 5 discuss the ongoing conflict in Ukraine and suggest that the war has not ended."
+  ],
+  "disputed_points": [
+    "Sources 2 and 4 are not directly relevant to the claim of the war's end."
+  ],
+  "missing_context": "Further verification is needed to determine the most recent developments and any potential negotiations or ceasefire agreements."
+}
+20:28:21 | INFO    | fact_checker.pipeline | Ollama returned verdict=mostly_false confidence=0.70
+20:28:21 | DEBUG   | fact_checker.db | Saving fact into SQLite database: C:\Users\2005s\PycharmProjects\coursework\facts.sqlite3
+20:28:21 | INFO    | fact_checker.pipeline | Saved checked fact to database with id=12
+20:28:21 | INFO    | __main__ | HTTP 127.0.0.1 - "POST /api/check HTTP/1.1" 200 -
+20:30:22 | INFO    | __main__ | POST /api/check received from browser
+20:30:22 | INFO    | __main__ | GUI request: claim='saint petersburg was attacked by russia' model=gemma:latest per_source_limit=1
+20:30:22 | INFO    | fact_checker.pipeline | Starting fact check: saint petersburg was attacked by russia
+20:30:22 | INFO    | fact_checker.pipeline | Collecting articles from 15 sources
+20:30:22 | DEBUG   | fact_checker.sources.rss | BBC News: loading feed https://feeds.bbci.co.uk/news/rss.xml
+20:30:22 | DEBUG   | fact_checker.sources.rss | Sky News: loading feed https://feeds.skynews.com/feeds/rss/world.xml
+20:30:22 | DEBUG   | fact_checker.sources.rss | Associated Press: loading feed https://apnews.com/hub/ap-top-news?output=rss
+20:30:22 | DEBUG   | fact_checker.sources.rss | CNN: loading feed http://rss.cnn.com/rss/edition.rss
+20:30:22 | DEBUG   | fact_checker.sources.rss | The New York Times: loading feed https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml
+20:30:22 | DEBUG   | fact_checker.sources.rss | The Guardian: loading feed https://www.theguardian.com/world/rss
+20:30:22 | DEBUG   | fact_checker.sources.rss | Al Jazeera: loading feed https://www.aljazeera.com/xml/rss/all.xml
+20:30:22 | DEBUG   | fact_checker.sources.rss | NPR: loading feed https://feeds.npr.org/1001/rss.xml
+20:30:23 | DEBUG   | fact_checker.sources.rss | CNN: google news search saint petersburg was attacked by russia
+20:30:24 | DEBUG   | fact_checker.sources.rss | Al Jazeera: google news search saint petersburg was attacked by russia
+20:30:24 | DEBUG   | fact_checker.sources.rss | NPR: google news search saint petersburg was attacked by russia
+20:30:24 | DEBUG   | fact_checker.sources.rss | BBC News: google news search saint petersburg was attacked by russia
+20:30:24 | DEBUG   | fact_checker.sources.rss | Sky News: google news search saint petersburg was attacked by russia
+20:30:24 | DEBUG   | fact_checker.sources.rss | The Guardian: google news search saint petersburg was attacked by russia
+20:30:24 | DEBUG   | fact_checker.sources.rss | The New York Times: google news search saint petersburg was attacked by russia
+20:30:25 | DEBUG   | fact_checker.sources.rss | Associated Press: google news search saint petersburg was attacked by russia
+20:30:25 | DEBUG   | fact_checker.sources.rss | CNN: google news search saint petersburg attacked russia
+20:30:25 | DEBUG   | fact_checker.sources.rss | NPR: google news search saint petersburg attacked russia
+20:30:25 | DEBUG   | fact_checker.sources.rss | Sky News: google news search saint petersburg attacked russia
+20:30:25 | DEBUG   | fact_checker.sources.rss | Al Jazeera: google news search saint petersburg attacked russia
+20:30:26 | DEBUG   | fact_checker.sources.rss | BBC News: google news search saint petersburg attacked russia
+20:30:26 | DEBUG   | fact_checker.sources.rss | The Guardian: google news search saint petersburg attacked russia
+20:30:26 | DEBUG   | fact_checker.sources.rss | The New York Times: google news search saint petersburg attacked russia
+20:30:26 | DEBUG   | fact_checker.sources.rss | Sky News: loaded 6 feed item(s), 0 search item(s)
+20:30:26 | DEBUG   | fact_checker.sources.rss | DW: loading feed https://rss.dw.com/xml/rss-en-all
+20:30:26 | INFO    | fact_checker.pipeline | Sky News returned 0 relevant article(s)
+20:30:27 | DEBUG   | fact_checker.sources.rss | CNN: loaded 50 feed item(s), 200 search item(s)
+20:30:27 | DEBUG   | fact_checker.sources.rss | France 24: loading feed https://www.france24.com/en/rss
+20:30:27 | INFO    | fact_checker.pipeline | CNN returned 0 relevant article(s)
+20:30:27 | DEBUG   | fact_checker.sources.rss | NPR: loaded 10 feed item(s), 200 search item(s)
+20:30:27 | DEBUG   | fact_checker.sources.rss | Euronews: loading feed https://www.euronews.com/rss?level=theme&name=news
+20:30:27 | INFO    | fact_checker.pipeline | NPR returned 0 relevant article(s)
+20:30:27 | DEBUG   | fact_checker.sources.rss | Associated Press: google news search saint petersburg attacked russia
+20:30:27 | DEBUG   | fact_checker.sources.rss | Al Jazeera: loaded 25 feed item(s), 200 search item(s)
+20:30:27 | DEBUG   | fact_checker.sources.rss | Politico: loading feed https://rss.politico.com/politics-news.xml
+20:30:27 | INFO    | fact_checker.pipeline | Al Jazeera returned 0 relevant article(s)
+20:30:27 | DEBUG   | fact_checker.sources.rss | BBC News: loaded 35 feed item(s), 200 search item(s)
+20:30:27 | DEBUG   | fact_checker.sources.rss | CBS News: loading feed https://www.cbsnews.com/latest/rss/main
+20:30:27 | INFO    | fact_checker.pipeline | BBC News returned 0 relevant article(s)
+20:30:27 | DEBUG   | fact_checker.sources.rss | The Guardian: loaded 45 feed item(s), 200 search item(s)
+20:30:27 | DEBUG   | fact_checker.sources.rss | ABC News: loading feed https://abcnews.go.com/abcnews/topstories
+20:30:27 | INFO    | fact_checker.pipeline | The Guardian returned 0 relevant article(s)
+20:30:27 | DEBUG   | fact_checker.sources.rss | DW: google news search saint petersburg was attacked by russia
+20:30:27 | DEBUG   | fact_checker.sources.rss | The New York Times: loaded 17 feed item(s), 200 search item(s)
+20:30:27 | DEBUG   | fact_checker.sources.rss | NBC News: loading feed https://feeds.nbcnews.com/nbcnews/public/news
+20:30:27 | INFO    | fact_checker.pipeline | The New York Times returned 0 relevant article(s)
+20:30:28 | DEBUG   | fact_checker.sources.rss | France 24: google news search saint petersburg was attacked by russia
+20:30:28 | DEBUG   | fact_checker.sources.rss | Euronews: google news search saint petersburg was attacked by russia
+20:30:28 | DEBUG   | fact_checker.sources.rss | Politico: google news search saint petersburg was attacked by russia
+20:30:28 | DEBUG   | fact_checker.sources.rss | CBS News: google news search saint petersburg was attacked by russia
+20:30:29 | DEBUG   | fact_checker.sources.rss | Associated Press: loaded 0 feed item(s), 200 search item(s)
+20:30:29 | DEBUG   | fact_checker.sources.rss | Associated Press: loading article text score=0.75 url=https://news.google.com/rss/articles/CBMivwFBVV95cUxQTURTSmJwTVYyTkhVRDloRndXeFVLakllUkxFNVlEYXJyX3lRTnIwWk91UHFtUVRhM0xPemU4NUFFNlU5eW5IalRDU2VCbEJkNUFlRmNwVVFXMXA2aElDX3FfeUxfdkFUOGlWbllhVm5MdUU2VkdvOFBwSy1SYmNaTVdXZGhTeGI5UURaa0U2RTZ0eklxRVVpMi05djU1SWctSm1ua043bWh0WHBpYzljUE5mSWtxNW4tSHhsNnZ5cw?oc=5
+20:30:29 | DEBUG   | fact_checker.sources.rss | NBC News: google news search saint petersburg was attacked by russia
+20:30:29 | DEBUG   | fact_checker.sources.rss | DW: google news search saint petersburg attacked russia
+20:30:29 | DEBUG   | fact_checker.sources.rss | ABC News: google news search saint petersburg was attacked by russia
+20:30:29 | DEBUG   | fact_checker.sources.rss | France 24: google news search saint petersburg attacked russia
+20:30:30 | DEBUG   | fact_checker.sources.rss | CBS News: google news search saint petersburg attacked russia
+20:30:30 | DEBUG   | fact_checker.sources.rss | Politico: google news search saint petersburg attacked russia
+20:30:30 | DEBUG   | fact_checker.sources.rss | Euronews: google news search saint petersburg attacked russia
+20:30:30 | DEBUG   | fact_checker.sources.rss | NBC News: google news search saint petersburg attacked russia
+20:30:30 | DEBUG   | fact_checker.sources.rss | ABC News: google news search saint petersburg attacked russia
+20:30:30 | DEBUG   | fact_checker.sources.rss | DW: loaded 142 feed item(s), 200 search item(s)
+20:30:30 | DEBUG   | fact_checker.sources.rss | DW: loading article text score=0.75 url=https://www.dw.com/en/ukraine-drones-hit-saint-petersburg-as-economic-forum-starts/a-77400574?maca=en-rss-en-all-1573-xml-mrss
+20:30:31 | DEBUG   | fact_checker.sources.rss | France 24: loaded 24 feed item(s), 200 search item(s)
+20:30:31 | DEBUG   | fact_checker.sources.rss | France 24: loading article text score=0.75 url=https://www.france24.com/en/ukraine-s-attack-on-saint-petersburg-brings-war-back-to-russia
+20:30:31 | DEBUG   | fact_checker.sources.rss | Associated Press: article text chars=832 title=Russia’s Putin meets with Iranian FM Araghchi in Saint Petersburg - AP News
+20:30:31 | INFO    | fact_checker.pipeline | Associated Press returned 1 relevant article(s)
+20:30:31 | DEBUG   | fact_checker.sources.rss | CBS News: loaded 30 feed item(s), 200 search item(s)
+20:30:31 | INFO    | fact_checker.pipeline | CBS News returned 0 relevant article(s)
+20:30:31 | DEBUG   | fact_checker.sources.rss | ABC News: loaded 25 feed item(s), 0 search item(s)
+20:30:31 | INFO    | fact_checker.pipeline | ABC News returned 0 relevant article(s)
+20:30:31 | DEBUG   | fact_checker.sources.rss | France 24: article text request failed for https://www.france24.com/en/ukraine-s-attack-on-saint-petersburg-brings-war-back-to-russia
+20:30:31 | DEBUG   | fact_checker.sources.rss | France 24: article text chars=0 title=Ukraine's attack on Saint Petersburg 'brings war back to Russia'
+20:30:31 | INFO    | fact_checker.pipeline | France 24 returned 1 relevant article(s)
+20:30:31 | DEBUG   | fact_checker.sources.rss | Politico: loaded 30 feed item(s), 200 search item(s)
+20:30:31 | INFO    | fact_checker.pipeline | Politico returned 0 relevant article(s)
+20:30:31 | DEBUG   | fact_checker.sources.rss | Euronews: loaded 50 feed item(s), 200 search item(s)
+20:30:31 | INFO    | fact_checker.pipeline | Euronews returned 0 relevant article(s)
+20:30:32 | DEBUG   | fact_checker.sources.rss | NBC News: loaded 25 feed item(s), 200 search item(s)
+20:30:32 | INFO    | fact_checker.pipeline | NBC News returned 0 relevant article(s)
+20:30:32 | DEBUG   | fact_checker.sources.rss | DW: article text chars=2208 title=Ukraine drones hit Saint Petersburg as economic forum starts
+20:30:32 | INFO    | fact_checker.pipeline | DW returned 1 relevant article(s)
+20:30:34 | WARNING | fact_checker.ollama_client | Embedding model 'nomic-embed-text' unavailable (404 Client Error: Not Found for url: http://localhost:11434/api/embed). Falling back to keyword relevance. Run `ollama pull nomic-embed-text` to enable semantic matching.
+20:30:34 | INFO    | fact_checker.ollama_client | Deterministic semantic filter kept 3/3 article(s)
+20:30:34 | INFO    | fact_checker.ollama_client | Deterministic keep [context 0.75] Associated Press: Russia’s Putin meets with Iranian FM Araghchi in Saint Petersburg - AP News
+20:30:34 | INFO    | fact_checker.ollama_client | Deterministic keep [context 0.75] France 24: Ukraine's attack on Saint Petersburg 'brings war back to Russia'
+20:30:34 | INFO    | fact_checker.ollama_client | Deterministic keep [context 0.75] DW: Ukraine drones hit Saint Petersburg as economic forum starts
+20:31:21 | DEBUG   | fact_checker.ollama_client | Raw relevance response: {
+  "articles": [
+    {
+      "id": 1,
+      "relation": "unrelated",
+      "score": 0.0,
+      "reason": "Discusses cookie tracking and personalization, unrelated to the claim about the attack in Saint Petersburg."
+    },
+    {
+      "id": 2,
+      "relation": "supports",
+      "score": 0.8,
+      "reason": "Mentions Ukraine's attack on Saint Petersburg as a response to Russian strikes, supporting the claim."
+    },
+    {
+      "id": 3,
+      "relation": "supports",
+      "score": 0.7,
+      "reason": "Reports Ukrainian drone attacks on energy and military targets in Saint Petersburg, confirming the claim."
+    }
+  ]
+}
+20:31:21 | INFO    | fact_checker.ollama_client | Semantic filter kept 2/3 article(s)
+20:31:21 | INFO    | fact_checker.ollama_client | Kept [supports 0.80] France 24: Ukraine's attack on Saint Petersburg 'brings war back to Russia'
+20:31:21 | INFO    | fact_checker.ollama_client | Kept [supports 0.75] DW: Ukraine drones hit Saint Petersburg as economic forum starts
+20:31:21 | INFO    | fact_checker.pipeline | Collected 2 source articles. Sending to Ollama.
+20:31:21 | INFO    | fact_checker.ollama_client | Calling Ollama model=gemma:latest url=http://localhost:11434 with 2 article(s)
+20:32:06 | DEBUG   | fact_checker.ollama_client | Raw Ollama response: {
+  "verdict": "true",
+  "verified_story": "Ukrainian drone attacks targeted energy and military infrastructure in Saint Petersburg, Russia, during the ongoing conflict between Russia and Ukraine. The attacks were reportedly aimed at disrupting the Saint Petersburg International Economic Forum, which is being hosted by Russian President Vladimir Putin.",
+  "confidence": 0.8,
+  "agreed_points": [
+    "Ukraine's attack on Saint Petersburg is in retaliation to Russian strikes on Ukrainian cities.",
+    "The attacks caused damage to infrastructure targets in Saint Petersburg."
+  ],
+  "disputed_points": [],
+  "missing_context": "Further investigation is needed to determine the full extent of the damage caused by the drone attacks and any potential consequences for the ongoing conflict."
+}
+20:32:06 | INFO    | fact_checker.pipeline | Ollama returned verdict=true confidence=0.80
+20:32:06 | DEBUG   | fact_checker.db | Saving fact into SQLite database: C:\Users\2005s\PycharmProjects\coursework\facts.sqlite3
+20:32:06 | INFO    | fact_checker.pipeline | Saved checked fact to database with id=13
+20:32:06 | INFO    | __main__ | HTTP 127.0.0.1 - "POST /api/check HTTP/1.1" 200 -
+20:35:32 | INFO    | fact_checker.logging_config | Debug logging enabled. Console output is mirrored to C:\Users\2005s\PycharmProjects\coursework\debug.log
+20:35:32 | INFO    | __main__ | Fact checker GUI: http://localhost:8000
+20:35:32 | INFO    | __main__ | Paste a claim in the browser. Every pipeline step will print here.
+20:35:51 | INFO    | __main__ | HTTP 127.0.0.1 - "GET / HTTP/1.1" 200 -
+20:35:51 | INFO    | __main__ | HTTP 127.0.0.1 - "GET /web/styles.css HTTP/1.1" 200 -
+20:35:51 | INFO    | __main__ | HTTP 127.0.0.1 - "GET /web/app.js HTTP/1.1" 200 -
+20:35:51 | INFO    | __main__ | HTTP 127.0.0.1 - "GET /favicon.ico HTTP/1.1" 404 -
+20:36:21 | INFO    | __main__ | POST /api/check received from browser
+20:36:21 | INFO    | __main__ | GUI request: claim='russia atacked saint petersburg' model=llama3.1 per_source_limit=1
+20:36:21 | INFO    | fact_checker.pipeline | Starting fact check: russia atacked saint petersburg
+20:36:21 | INFO    | fact_checker.pipeline | Collecting articles from 15 sources
+20:36:21 | DEBUG   | fact_checker.sources.rss | BBC News: loading feed https://feeds.bbci.co.uk/news/rss.xml
+20:36:21 | DEBUG   | fact_checker.sources.rss | Sky News: loading feed https://feeds.skynews.com/feeds/rss/world.xml
+20:36:21 | DEBUG   | fact_checker.sources.rss | Associated Press: loading feed https://apnews.com/hub/ap-top-news?output=rss
+20:36:21 | DEBUG   | fact_checker.sources.rss | CNN: loading feed http://rss.cnn.com/rss/edition.rss
+20:36:21 | DEBUG   | fact_checker.sources.rss | The New York Times: loading feed https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml
+20:36:21 | DEBUG   | fact_checker.sources.rss | The Guardian: loading feed https://www.theguardian.com/world/rss
+20:36:21 | DEBUG   | fact_checker.sources.rss | Al Jazeera: loading feed https://www.aljazeera.com/xml/rss/all.xml
+20:36:21 | DEBUG   | fact_checker.sources.rss | NPR: loading feed https://feeds.npr.org/1001/rss.xml
+20:36:21 | DEBUG   | fact_checker.sources.rss | CNN: google news search russia atacked saint petersburg
+20:36:22 | DEBUG   | fact_checker.sources.rss | Al Jazeera: google news search russia atacked saint petersburg
+20:36:22 | DEBUG   | fact_checker.sources.rss | BBC News: google news search russia atacked saint petersburg
+20:36:22 | DEBUG   | fact_checker.sources.rss | NPR: google news search russia atacked saint petersburg
+20:36:22 | DEBUG   | fact_checker.sources.rss | Sky News: google news search russia atacked saint petersburg
+20:36:22 | DEBUG   | fact_checker.sources.rss | The New York Times: google news search russia atacked saint petersburg
+20:36:22 | DEBUG   | fact_checker.sources.rss | The Guardian: google news search russia atacked saint petersburg
+20:36:23 | DEBUG   | fact_checker.sources.rss | CNN: loaded 50 feed item(s), 100 search item(s)
+20:36:23 | DEBUG   | fact_checker.sources.rss | DW: loading feed https://rss.dw.com/xml/rss-en-all
+20:36:23 | INFO    | fact_checker.pipeline | CNN returned 0 relevant article(s)
+20:36:23 | DEBUG   | fact_checker.sources.rss | Sky News: loaded 6 feed item(s), 0 search item(s)
+20:36:23 | DEBUG   | fact_checker.sources.rss | France 24: loading feed https://www.france24.com/en/rss
+20:36:23 | INFO    | fact_checker.pipeline | Sky News returned 0 relevant article(s)
+20:36:24 | DEBUG   | fact_checker.sources.rss | BBC News: loaded 34 feed item(s), 100 search item(s)
+20:36:24 | DEBUG   | fact_checker.sources.rss | Euronews: loading feed https://www.euronews.com/rss?level=theme&name=news
+20:36:24 | INFO    | fact_checker.pipeline | BBC News returned 0 relevant article(s)
+20:36:24 | DEBUG   | fact_checker.sources.rss | Associated Press: google news search russia atacked saint petersburg
+20:36:24 | DEBUG   | fact_checker.sources.rss | NPR: loaded 10 feed item(s), 100 search item(s)
+20:36:24 | DEBUG   | fact_checker.sources.rss | Politico: loading feed https://rss.politico.com/politics-news.xml
+20:36:24 | INFO    | fact_checker.pipeline | NPR returned 0 relevant article(s)
+20:36:24 | DEBUG   | fact_checker.sources.rss | Al Jazeera: loaded 25 feed item(s), 100 search item(s)
+20:36:24 | DEBUG   | fact_checker.sources.rss | CBS News: loading feed https://www.cbsnews.com/latest/rss/main
+20:36:24 | INFO    | fact_checker.pipeline | Al Jazeera returned 0 relevant article(s)
+20:36:24 | DEBUG   | fact_checker.sources.rss | The New York Times: loaded 17 feed item(s), 100 search item(s)
+20:36:24 | DEBUG   | fact_checker.sources.rss | ABC News: loading feed https://abcnews.go.com/abcnews/topstories
+20:36:24 | INFO    | fact_checker.pipeline | The New York Times returned 0 relevant article(s)
+20:36:24 | DEBUG   | fact_checker.sources.rss | The Guardian: loaded 45 feed item(s), 100 search item(s)
+20:36:24 | DEBUG   | fact_checker.sources.rss | NBC News: loading feed https://feeds.nbcnews.com/nbcnews/public/news
+20:36:24 | INFO    | fact_checker.pipeline | The Guardian returned 0 relevant article(s)
+20:36:25 | DEBUG   | fact_checker.sources.rss | DW: google news search russia atacked saint petersburg
+20:36:25 | DEBUG   | fact_checker.sources.rss | France 24: google news search russia atacked saint petersburg
+20:36:25 | DEBUG   | fact_checker.sources.rss | Politico: google news search russia atacked saint petersburg
+20:36:25 | DEBUG   | fact_checker.sources.rss | Euronews: google news search russia atacked saint petersburg
+20:36:25 | DEBUG   | fact_checker.sources.rss | CBS News: google news search russia atacked saint petersburg
+20:36:25 | DEBUG   | fact_checker.sources.rss | Associated Press: loaded 0 feed item(s), 100 search item(s)
+20:36:25 | DEBUG   | fact_checker.sources.rss | Associated Press: loading article text score=0.75 url=https://news.google.com/rss/articles/CBMivwFBVV95cUxQTURTSmJwTVYyTkhVRDloRndXeFVLakllUkxFNVlEYXJyX3lRTnIwWk91UHFtUVRhM0xPemU4NUFFNlU5eW5IalRDU2VCbEJkNUFlRmNwVVFXMXA2aElDX3FfeUxfdkFUOGlWbllhVm5MdUU2VkdvOFBwSy1SYmNaTVdXZGhTeGI5UURaa0U2RTZ0eklxRVVpMi05djU1SWctSm1ua043bWh0WHBpYzljUE5mSWtxNW4tSHhsNnZ5cw?oc=5
+20:36:25 | DEBUG   | fact_checker.sources.rss | NBC News: google news search russia atacked saint petersburg
+20:36:26 | DEBUG   | fact_checker.sources.rss | France 24: loaded 24 feed item(s), 100 search item(s)
+20:36:26 | DEBUG   | fact_checker.sources.rss | France 24: loading article text score=0.75 url=https://www.france24.com/en/ukraine-s-attack-on-saint-petersburg-brings-war-back-to-russia
+20:36:26 | DEBUG   | fact_checker.sources.rss | DW: loaded 142 feed item(s), 100 search item(s)
+20:36:26 | DEBUG   | fact_checker.sources.rss | DW: loading article text score=0.75 url=https://www.dw.com/en/ukraine-drones-hit-saint-petersburg-as-economic-forum-starts/a-77400574?maca=en-rss-en-all-1573-xml-mrss
+20:36:26 | DEBUG   | fact_checker.sources.rss | ABC News: google news search russia atacked saint petersburg
+20:36:27 | DEBUG   | fact_checker.sources.rss | Politico: loaded 30 feed item(s), 100 search item(s)
+20:36:27 | INFO    | fact_checker.pipeline | Politico returned 0 relevant article(s)
+20:36:27 | DEBUG   | fact_checker.sources.rss | CBS News: loaded 30 feed item(s), 100 search item(s)
+20:36:27 | INFO    | fact_checker.pipeline | CBS News returned 0 relevant article(s)
+20:36:27 | DEBUG   | fact_checker.sources.rss | France 24: article text request failed for https://www.france24.com/en/ukraine-s-attack-on-saint-petersburg-brings-war-back-to-russia
+20:36:27 | DEBUG   | fact_checker.sources.rss | France 24: article text chars=0 title=Ukraine's attack on Saint Petersburg 'brings war back to Russia'
+20:36:27 | INFO    | fact_checker.pipeline | France 24 returned 1 relevant article(s)
+20:36:27 | DEBUG   | fact_checker.sources.rss | Euronews: loaded 50 feed item(s), 100 search item(s)
+20:36:27 | INFO    | fact_checker.pipeline | Euronews returned 0 relevant article(s)
+20:36:27 | DEBUG   | fact_checker.sources.rss | NBC News: loaded 25 feed item(s), 100 search item(s)
+20:36:27 | INFO    | fact_checker.pipeline | NBC News returned 0 relevant article(s)
+20:36:27 | DEBUG   | fact_checker.sources.rss | ABC News: loaded 25 feed item(s), 0 search item(s)
+20:36:27 | INFO    | fact_checker.pipeline | ABC News returned 0 relevant article(s)
+20:36:28 | DEBUG   | fact_checker.sources.rss | DW: article text chars=2208 title=Ukraine drones hit Saint Petersburg as economic forum starts
+20:36:28 | INFO    | fact_checker.pipeline | DW returned 1 relevant article(s)
+20:36:28 | DEBUG   | fact_checker.sources.rss | Associated Press: article text chars=832 title=Russia’s Putin meets with Iranian FM Araghchi in Saint Petersburg - AP News
+20:36:28 | INFO    | fact_checker.pipeline | Associated Press returned 1 relevant article(s)
+20:36:30 | WARNING | fact_checker.ollama_client | Embedding model 'nomic-embed-text' unavailable (404 Client Error: Not Found for url: http://localhost:11434/api/embed). Falling back to keyword relevance. Run `ollama pull nomic-embed-text` to enable semantic matching.
+20:36:30 | INFO    | fact_checker.ollama_client | Deterministic semantic filter kept 3/3 article(s)
+20:36:30 | INFO    | fact_checker.ollama_client | Deterministic keep [context 0.75] France 24: Ukraine's attack on Saint Petersburg 'brings war back to Russia'
+20:36:30 | INFO    | fact_checker.ollama_client | Deterministic keep [context 0.75] DW: Ukraine drones hit Saint Petersburg as economic forum starts
+20:36:30 | INFO    | fact_checker.ollama_client | Deterministic keep [context 0.75] Associated Press: Russia’s Putin meets with Iranian FM Araghchi in Saint Petersburg - AP News
+20:36:32 | WARNING | fact_checker.ollama_client | Ollama semantic filter unavailable/slow (404 Client Error: Not Found for url: http://localhost:11434/api/generate). Using deterministic filter.
+20:36:32 | INFO    | fact_checker.pipeline | Collected 3 source articles. Sending to Ollama.
+20:36:32 | INFO    | fact_checker.ollama_client | Calling Ollama model=llama3.1 url=http://localhost:11434 with 3 article(s)
+20:36:34 | WARNING | fact_checker.pipeline | Ollama final verification failed/slow (404 Client Error: Not Found for url: http://localhost:11434/api/generate). Using deterministic fallback.
+20:36:34 | INFO    | fact_checker.pipeline | Ollama returned verdict=not_enough_evidence confidence=0.00
+20:36:34 | DEBUG   | fact_checker.db | Saving fact into SQLite database: C:\Users\2005s\PycharmProjects\coursework\facts.sqlite3
+20:36:34 | INFO    | fact_checker.pipeline | Saved checked fact to database with id=14
+20:36:34 | INFO    | __main__ | HTTP 127.0.0.1 - "POST /api/check HTTP/1.1" 200 -
+20:47:32 | INFO    | fact_checker.logging_config | Debug logging enabled. Console output is mirrored to C:\Users\2005s\PycharmProjects\coursework\debug.log
+20:47:32 | INFO    | __main__ | Fact checker GUI: http://localhost:8000
+20:47:32 | INFO    | __main__ | Paste a claim in the browser. Every pipeline step will print here.
+20:47:34 | INFO    | __main__ | HTTP 127.0.0.1 - "GET / HTTP/1.1" 200 -
+20:47:34 | INFO    | __main__ | HTTP 127.0.0.1 - "GET /web/styles.css HTTP/1.1" 200 -
+20:47:34 | INFO    | __main__ | HTTP 127.0.0.1 - "GET /web/app.js HTTP/1.1" 200 -
+20:47:59 | INFO    | __main__ | POST /api/check received from browser
+20:47:59 | INFO    | __main__ | GUI request: claim='ukraine attacks saint petersburg' model=llama3.1 per_source_limit=1
+20:47:59 | INFO    | fact_checker.pipeline | Starting fact check: ukraine attacks saint petersburg
+20:47:59 | INFO    | fact_checker.pipeline | Collecting articles from 15 sources
+20:47:59 | DEBUG   | fact_checker.sources.rss | BBC News: loading feed https://feeds.bbci.co.uk/news/rss.xml
+20:47:59 | DEBUG   | fact_checker.sources.rss | Sky News: loading feed https://feeds.skynews.com/feeds/rss/world.xml
+20:47:59 | DEBUG   | fact_checker.sources.rss | Associated Press: loading feed https://apnews.com/hub/ap-top-news?output=rss
+20:47:59 | DEBUG   | fact_checker.sources.rss | CNN: loading feed http://rss.cnn.com/rss/edition.rss
+20:47:59 | DEBUG   | fact_checker.sources.rss | The New York Times: loading feed https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml
+20:47:59 | DEBUG   | fact_checker.sources.rss | The Guardian: loading feed https://www.theguardian.com/world/rss
+20:47:59 | DEBUG   | fact_checker.sources.rss | Al Jazeera: loading feed https://www.aljazeera.com/xml/rss/all.xml
+20:47:59 | DEBUG   | fact_checker.sources.rss | NPR: loading feed https://feeds.npr.org/1001/rss.xml
+20:48:00 | DEBUG   | fact_checker.sources.rss | CNN: google news search ukraine attacks saint petersburg
+20:48:00 | DEBUG   | fact_checker.sources.rss | Al Jazeera: google news search ukraine attacks saint petersburg
+20:48:00 | DEBUG   | fact_checker.sources.rss | NPR: google news search ukraine attacks saint petersburg
+20:48:00 | DEBUG   | fact_checker.sources.rss | BBC News: google news search ukraine attacks saint petersburg
+20:48:00 | DEBUG   | fact_checker.sources.rss | The New York Times: google news search ukraine attacks saint petersburg
+20:48:00 | DEBUG   | fact_checker.sources.rss | Sky News: google news search ukraine attacks saint petersburg
+20:48:00 | DEBUG   | fact_checker.sources.rss | The Guardian: google news search ukraine attacks saint petersburg
+20:48:01 | DEBUG   | fact_checker.sources.rss | Associated Press: google news search ukraine attacks saint petersburg
+20:48:01 | DEBUG   | fact_checker.sources.rss | CNN: loaded 50 feed item(s), 99 search item(s)
+20:48:01 | DEBUG   | fact_checker.sources.rss | DW: loading feed https://rss.dw.com/xml/rss-en-all
+20:48:01 | INFO    | fact_checker.pipeline | CNN returned 0 relevant article(s)
+20:48:01 | DEBUG   | fact_checker.sources.rss | Sky News: loaded 6 feed item(s), 0 search item(s)
+20:48:01 | DEBUG   | fact_checker.sources.rss | France 24: loading feed https://www.france24.com/en/rss
+20:48:01 | INFO    | fact_checker.pipeline | Sky News returned 0 relevant article(s)
+20:48:01 | DEBUG   | fact_checker.sources.rss | NPR: loaded 10 feed item(s), 100 search item(s)
+20:48:01 | DEBUG   | fact_checker.sources.rss | Euronews: loading feed https://www.euronews.com/rss?level=theme&name=news
+20:48:01 | INFO    | fact_checker.pipeline | NPR returned 0 relevant article(s)
+20:48:01 | DEBUG   | fact_checker.sources.rss | Al Jazeera: loaded 25 feed item(s), 100 search item(s)
+20:48:01 | DEBUG   | fact_checker.sources.rss | Politico: loading feed https://rss.politico.com/politics-news.xml
+20:48:01 | INFO    | fact_checker.pipeline | Al Jazeera returned 0 relevant article(s)
+20:48:01 | DEBUG   | fact_checker.sources.rss | BBC News: loaded 34 feed item(s), 100 search item(s)
+20:48:01 | DEBUG   | fact_checker.sources.rss | CBS News: loading feed https://www.cbsnews.com/latest/rss/main
+20:48:01 | INFO    | fact_checker.pipeline | BBC News returned 0 relevant article(s)
+20:48:01 | DEBUG   | fact_checker.sources.rss | The New York Times: loaded 17 feed item(s), 100 search item(s)
+20:48:01 | DEBUG   | fact_checker.sources.rss | ABC News: loading feed https://abcnews.go.com/abcnews/topstories
+20:48:01 | INFO    | fact_checker.pipeline | The New York Times returned 0 relevant article(s)
+20:48:02 | DEBUG   | fact_checker.sources.rss | France 24: google news search ukraine attacks saint petersburg
+20:48:02 | DEBUG   | fact_checker.sources.rss | DW: google news search ukraine attacks saint petersburg
+20:48:02 | DEBUG   | fact_checker.sources.rss | The Guardian: loaded 45 feed item(s), 100 search item(s)
+20:48:02 | DEBUG   | fact_checker.sources.rss | NBC News: loading feed https://feeds.nbcnews.com/nbcnews/public/news
+20:48:02 | INFO    | fact_checker.pipeline | The Guardian returned 0 relevant article(s)
+20:48:02 | DEBUG   | fact_checker.sources.rss | Politico: google news search ukraine attacks saint petersburg
+20:48:02 | DEBUG   | fact_checker.sources.rss | Euronews: google news search ukraine attacks saint petersburg
+20:48:02 | DEBUG   | fact_checker.sources.rss | CBS News: google news search ukraine attacks saint petersburg
+20:48:02 | DEBUG   | fact_checker.sources.rss | Associated Press: loaded 0 feed item(s), 100 search item(s)
+20:48:02 | INFO    | fact_checker.pipeline | Associated Press returned 0 relevant article(s)
+20:48:03 | DEBUG   | fact_checker.sources.rss | NBC News: google news search ukraine attacks saint petersburg
+20:48:03 | DEBUG   | fact_checker.sources.rss | ABC News: google news search ukraine attacks saint petersburg
+20:48:03 | DEBUG   | fact_checker.sources.rss | DW: loaded 142 feed item(s), 100 search item(s)
+20:48:03 | DEBUG   | fact_checker.sources.rss | DW: loading article text score=0.75 url=https://www.dw.com/en/ukraine-drones-hit-saint-petersburg-as-economic-forum-starts/a-77400574?maca=en-rss-en-all-1573-xml-mrss
+20:48:03 | DEBUG   | fact_checker.sources.rss | France 24: loaded 24 feed item(s), 100 search item(s)
+20:48:03 | DEBUG   | fact_checker.sources.rss | France 24: loading article text score=1.00 url=https://www.france24.com/en/ukrainian-drones-hit-saint-petersburg-as-russian-davos-opens-in-the-city
+20:48:03 | DEBUG   | fact_checker.sources.rss | CBS News: loaded 30 feed item(s), 90 search item(s)
+20:48:03 | INFO    | fact_checker.pipeline | CBS News returned 0 relevant article(s)
+20:48:03 | DEBUG   | fact_checker.sources.rss | Politico: loaded 30 feed item(s), 80 search item(s)
+20:48:03 | INFO    | fact_checker.pipeline | Politico returned 0 relevant article(s)
+20:48:03 | DEBUG   | fact_checker.sources.rss | Euronews: loaded 50 feed item(s), 100 search item(s)
+20:48:03 | INFO    | fact_checker.pipeline | Euronews returned 0 relevant article(s)
+20:48:03 | DEBUG   | fact_checker.sources.rss | ABC News: loaded 25 feed item(s), 0 search item(s)
+20:48:03 | INFO    | fact_checker.pipeline | ABC News returned 0 relevant article(s)
+20:48:03 | DEBUG   | fact_checker.sources.rss | France 24: article text request failed for https://www.france24.com/en/ukrainian-drones-hit-saint-petersburg-as-russian-davos-opens-in-the-city
+20:48:03 | DEBUG   | fact_checker.sources.rss | France 24: article text chars=0 title=Ukrainian drones hit Saint Petersburg as 'Russian Davos' opens in the city
+20:48:03 | INFO    | fact_checker.pipeline | France 24 returned 1 relevant article(s)
+20:48:04 | DEBUG   | fact_checker.sources.rss | NBC News: loaded 25 feed item(s), 100 search item(s)
+20:48:04 | INFO    | fact_checker.pipeline | NBC News returned 0 relevant article(s)
+20:48:04 | DEBUG   | fact_checker.sources.rss | DW: article text chars=2208 title=Ukraine drones hit Saint Petersburg as economic forum starts
+20:48:04 | INFO    | fact_checker.pipeline | DW returned 1 relevant article(s)
+20:48:06 | WARNING | fact_checker.ollama_client | Embedding model 'nomic-embed-text' unavailable (404 Client Error: Not Found for url: http://localhost:11434/api/embed). Falling back to keyword relevance. Run `ollama pull nomic-embed-text` to enable semantic matching.
+20:48:06 | INFO    | fact_checker.ollama_client | Deterministic semantic filter kept 2/2 article(s)
+20:48:06 | INFO    | fact_checker.ollama_client | Deterministic keep [context 1.00] France 24: Ukrainian drones hit Saint Petersburg as 'Russian Davos' opens in the city
+20:48:06 | INFO    | fact_checker.ollama_client | Deterministic keep [context 0.75] DW: Ukraine drones hit Saint Petersburg as economic forum starts
+20:48:36 | DEBUG   | fact_checker.ollama_client | Raw relevance response: {
+  "articles": [
+    {
+      "id": 1,
+      "relation": "supports",
+      "score": 0.8,
+      "reason": "Article directly states that Ukrainian drones hit Saint Petersburg, matching the claim's subject and predicate."
+    },
+    {
+      "id": 2,
+      "relation": "refutes",
+      "score": 0.9,
+      "reason": "Article reports that Ukraine attacked Saint Petersburg, but it was actually Russia hosting an economic forum, reversing the roles of the actor and target in the claim."
+    }
+  ]
+}
+20:48:36 | INFO    | fact_checker.ollama_client | Semantic filter kept 2/2 article(s)
+20:48:36 | INFO    | fact_checker.ollama_client | Kept [supports 1.00] France 24: Ukrainian drones hit Saint Petersburg as 'Russian Davos' opens in the city
+20:48:36 | INFO    | fact_checker.ollama_client | Kept [refutes 0.90] DW: Ukraine drones hit Saint Petersburg as economic forum starts
+20:48:36 | INFO    | fact_checker.pipeline | Collected 2 source articles. Sending to Ollama.
+20:48:36 | INFO    | fact_checker.ollama_client | Calling Ollama model=llama3.1 url=http://localhost:11434 with 2 article(s)
+20:48:48 | DEBUG   | fact_checker.ollama_client | Raw Ollama response: {
+  "verdict": "false",
+  "verified_story": "Ukraine did not attack Saint Petersburg, but rather the city was attacked by Ukraine.",
+  "confidence": 1.0,
+  "agreed_points": [
+    "The city of Saint Petersburg was attacked by Ukrainian drones.",
+    "The attack occurred on June 3, 2026."
+  ],
+  "disputed_points": [
+    "The claim states that Ukraine attacked Saint Petersburg, but the sources show that it was actually Ukraine that was attacking Russia's territory."
+  ],
+  "missing_context": []
+}
+20:48:48 | INFO    | fact_checker.pipeline | Ollama returned verdict=false confidence=1.00
+20:48:48 | DEBUG   | fact_checker.db | Saving fact into SQLite database: C:\Users\2005s\PycharmProjects\coursework\facts.sqlite3
+20:48:48 | INFO    | fact_checker.pipeline | Saved checked fact to database with id=15
+20:48:48 | INFO    | __main__ | HTTP 127.0.0.1 - "POST /api/check HTTP/1.1" 200 -
+20:50:28 | INFO    | fact_checker.logging_config | Debug logging enabled. Console output is mirrored to C:\Users\2005s\PycharmProjects\coursework\debug.log
+20:50:28 | INFO    | __main__ | Fact checker GUI: http://localhost:8000
+20:50:28 | INFO    | __main__ | Paste a claim in the browser. Every pipeline step will print here.
+20:50:33 | INFO    | __main__ | HTTP 127.0.0.1 - "GET / HTTP/1.1" 200 -
+20:50:33 | INFO    | __main__ | HTTP 127.0.0.1 - "GET /web/styles.css HTTP/1.1" 200 -
+20:50:33 | INFO    | __main__ | HTTP 127.0.0.1 - "GET /web/app.js HTTP/1.1" 200 -
+20:50:33 | INFO    | __main__ | HTTP 127.0.0.1 - "GET /favicon.ico HTTP/1.1" 404 -
+20:50:42 | INFO    | __main__ | POST /api/check received from browser
+20:50:42 | INFO    | __main__ | GUI request: claim='putin is dead' model=llama3.1 per_source_limit=1
+20:50:42 | INFO    | fact_checker.pipeline | Starting fact check: putin is dead
+20:50:42 | INFO    | fact_checker.pipeline | Collecting articles from 15 sources
+20:50:42 | DEBUG   | fact_checker.sources.rss | BBC News: loading feed https://feeds.bbci.co.uk/news/rss.xml
+20:50:42 | DEBUG   | fact_checker.sources.rss | Sky News: loading feed https://feeds.skynews.com/feeds/rss/world.xml
+20:50:42 | DEBUG   | fact_checker.sources.rss | Associated Press: loading feed https://apnews.com/hub/ap-top-news?output=rss
+20:50:42 | DEBUG   | fact_checker.sources.rss | CNN: loading feed http://rss.cnn.com/rss/edition.rss
+20:50:42 | DEBUG   | fact_checker.sources.rss | The New York Times: loading feed https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml
+20:50:42 | DEBUG   | fact_checker.sources.rss | The Guardian: loading feed https://www.theguardian.com/world/rss
+20:50:42 | DEBUG   | fact_checker.sources.rss | Al Jazeera: loading feed https://www.aljazeera.com/xml/rss/all.xml
+20:50:42 | DEBUG   | fact_checker.sources.rss | NPR: loading feed https://feeds.npr.org/1001/rss.xml
+20:50:42 | DEBUG   | fact_checker.sources.rss | CNN: google news search putin is dead
+20:50:42 | DEBUG   | fact_checker.sources.rss | BBC News: google news search putin is dead
+20:50:42 | DEBUG   | fact_checker.sources.rss | The New York Times: google news search putin is dead
+20:50:42 | DEBUG   | fact_checker.sources.rss | NPR: google news search putin is dead
+20:50:42 | DEBUG   | fact_checker.sources.rss | Al Jazeera: google news search putin is dead
+20:50:43 | DEBUG   | fact_checker.sources.rss | Sky News: google news search putin is dead
+20:50:43 | DEBUG   | fact_checker.sources.rss | The Guardian: google news search putin is dead
+20:50:43 | DEBUG   | fact_checker.sources.rss | Associated Press: google news search putin is dead
+20:50:43 | DEBUG   | fact_checker.sources.rss | CNN: google news search "putin is dead"
+20:50:43 | DEBUG   | fact_checker.sources.rss | Sky News: google news search "putin is dead"
+20:50:44 | DEBUG   | fact_checker.sources.rss | BBC News: google news search "putin is dead"
+20:50:44 | DEBUG   | fact_checker.sources.rss | The New York Times: google news search "putin is dead"
+20:50:44 | DEBUG   | fact_checker.sources.rss | The Guardian: google news search "putin is dead"
+20:50:44 | DEBUG   | fact_checker.sources.rss | NPR: google news search "putin is dead"
+20:50:44 | DEBUG   | fact_checker.sources.rss | Al Jazeera: google news search "putin is dead"
+20:50:44 | DEBUG   | fact_checker.sources.rss | CNN: google news search "putin dead"
+20:50:44 | DEBUG   | fact_checker.sources.rss | Sky News: google news search "putin dead"
+20:50:44 | DEBUG   | fact_checker.sources.rss | BBC News: google news search "putin dead"
+20:50:44 | DEBUG   | fact_checker.sources.rss | Associated Press: google news search "putin is dead"
+20:50:44 | DEBUG   | fact_checker.sources.rss | The Guardian: google news search "putin dead"
+20:50:44 | DEBUG   | fact_checker.sources.rss | The New York Times: google news search "putin dead"
+20:50:45 | DEBUG   | fact_checker.sources.rss | NPR: google news search "putin dead"
+20:50:45 | DEBUG   | fact_checker.sources.rss | Al Jazeera: google news search "putin dead"
+20:50:45 | DEBUG   | fact_checker.sources.rss | CNN: google news search "putin died"
+20:50:45 | DEBUG   | fact_checker.sources.rss | Sky News: google news search "putin died"
+20:50:45 | DEBUG   | fact_checker.sources.rss | BBC News: google news search "putin died"
+20:50:45 | DEBUG   | fact_checker.sources.rss | Al Jazeera: google news search "putin died"
+20:50:45 | DEBUG   | fact_checker.sources.rss | The Guardian: google news search "putin died"
+20:50:45 | DEBUG   | fact_checker.sources.rss | NPR: google news search "putin died"
+20:50:45 | DEBUG   | fact_checker.sources.rss | Associated Press: google news search "putin dead"
+20:50:45 | DEBUG   | fact_checker.sources.rss | The New York Times: google news search "putin died"
+20:50:46 | DEBUG   | fact_checker.sources.rss | CNN: google news search "putin death"
+20:50:46 | DEBUG   | fact_checker.sources.rss | Sky News: google news search "putin death"
+20:50:46 | DEBUG   | fact_checker.sources.rss | BBC News: google news search "putin death"
+20:50:46 | DEBUG   | fact_checker.sources.rss | NPR: google news search "putin death"
+20:50:46 | DEBUG   | fact_checker.sources.rss | Associated Press: google news search "putin died"
+20:50:46 | DEBUG   | fact_checker.sources.rss | Al Jazeera: google news search "putin death"
+20:50:46 | DEBUG   | fact_checker.sources.rss | The Guardian: google news search "putin death"
+20:50:46 | DEBUG   | fact_checker.sources.rss | The New York Times: google news search "putin death"
+20:50:46 | DEBUG   | fact_checker.sources.rss | CNN: google news search "putin death rumors"
+20:50:46 | DEBUG   | fact_checker.sources.rss | Sky News: google news search "putin death rumors"
+20:50:46 | DEBUG   | fact_checker.sources.rss | BBC News: google news search "putin death rumors"
+20:50:47 | DEBUG   | fact_checker.sources.rss | NPR: google news search "putin death rumors"
+20:50:47 | DEBUG   | fact_checker.sources.rss | Al Jazeera: google news search "putin death rumors"
+20:50:47 | DEBUG   | fact_checker.sources.rss | The Guardian: google news search "putin death rumors"
+20:50:47 | DEBUG   | fact_checker.sources.rss | Associated Press: google news search "putin death"
+20:50:47 | DEBUG   | fact_checker.sources.rss | The New York Times: google news search "putin death rumors"
+20:50:47 | DEBUG   | fact_checker.sources.rss | Sky News: google news search "putin death hoax"
+20:50:47 | DEBUG   | fact_checker.sources.rss | CNN: google news search "putin death hoax"
+20:50:47 | DEBUG   | fact_checker.sources.rss | BBC News: google news search "putin death hoax"
+20:50:48 | DEBUG   | fact_checker.sources.rss | The Guardian: google news search "putin death hoax"
+20:50:48 | DEBUG   | fact_checker.sources.rss | NPR: google news search "putin death hoax"
+20:50:48 | DEBUG   | fact_checker.sources.rss | Associated Press: google news search "putin death rumors"
+20:50:48 | DEBUG   | fact_checker.sources.rss | Al Jazeera: google news search "putin death hoax"
+20:50:48 | DEBUG   | fact_checker.sources.rss | Sky News: google news search "is putin alive"
+20:50:48 | DEBUG   | fact_checker.sources.rss | CNN: google news search "is putin alive"
+20:50:48 | DEBUG   | fact_checker.sources.rss | The New York Times: google news search "putin death hoax"
+20:50:48 | DEBUG   | fact_checker.sources.rss | BBC News: google news search "is putin alive"
+20:50:48 | DEBUG   | fact_checker.sources.rss | The Guardian: google news search "is putin alive"
+20:50:49 | DEBUG   | fact_checker.sources.rss | Associated Press: google news search "putin death hoax"
+20:50:49 | DEBUG   | fact_checker.sources.rss | NPR: google news search "is putin alive"
+20:50:49 | DEBUG   | fact_checker.sources.rss | Al Jazeera: google news search "is putin alive"
+20:50:49 | DEBUG   | fact_checker.sources.rss | The New York Times: google news search "is putin alive"
+20:50:49 | DEBUG   | fact_checker.sources.rss | BBC News: loaded 34 feed item(s), 110 search item(s)
+20:50:49 | DEBUG   | fact_checker.sources.rss | DW: loading feed https://rss.dw.com/xml/rss-en-all
+20:50:49 | INFO    | fact_checker.pipeline | BBC News returned 0 relevant article(s)
+20:50:49 | DEBUG   | fact_checker.sources.rss | CNN: loaded 50 feed item(s), 103 search item(s)
+20:50:49 | DEBUG   | fact_checker.sources.rss | France 24: loading feed https://www.france24.com/en/rss
+20:50:49 | INFO    | fact_checker.pipeline | CNN returned 0 relevant article(s)
+20:50:49 | DEBUG   | fact_checker.sources.rss | Sky News: loaded 6 feed item(s), 0 search item(s)
+20:50:49 | DEBUG   | fact_checker.sources.rss | Euronews: loading feed https://www.euronews.com/rss?level=theme&name=news
+20:50:49 | INFO    | fact_checker.pipeline | Sky News returned 0 relevant article(s)
+20:50:49 | DEBUG   | fact_checker.sources.rss | The Guardian: loaded 45 feed item(s), 121 search item(s)
+20:50:49 | DEBUG   | fact_checker.sources.rss | Politico: loading feed https://rss.politico.com/politics-news.xml
+20:50:49 | INFO    | fact_checker.pipeline | The Guardian returned 0 relevant article(s)
+20:50:49 | DEBUG   | fact_checker.sources.rss | Associated Press: google news search "is putin alive"
+20:50:49 | DEBUG   | fact_checker.sources.rss | Al Jazeera: loaded 25 feed item(s), 109 search item(s)
+20:50:49 | DEBUG   | fact_checker.sources.rss | CBS News: loading feed https://www.cbsnews.com/latest/rss/main
+20:50:49 | INFO    | fact_checker.pipeline | Al Jazeera returned 0 relevant article(s)
+20:50:49 | DEBUG   | fact_checker.sources.rss | The New York Times: loaded 17 feed item(s), 115 search item(s)
+20:50:49 | DEBUG   | fact_checker.sources.rss | The New York Times: loading article text score=0.07 url=https://news.google.com/rss/articles/CBMijgFBVV95cUxONGxqaXo3Nk1nM2I4OWV2aHdqdFljUThUZWRTZG5CUDJIQk43WndEelZkTTR0QjJpeldGLVl5YUpzb0dUNmpDeDByLTNpUkZ1NEluNkVCTnFpRkJHemZkbGFGaDB0LTA3QUtsblJhOURHc2V3SVNXTmpUeDd5a0hyOWUzQUVCeldiQl91QXhB?oc=5
+20:50:49 | DEBUG   | fact_checker.sources.rss | NPR: loaded 10 feed item(s), 101 search item(s)
+20:50:49 | DEBUG   | fact_checker.sources.rss | NPR: loading article text score=0.07 url=https://www.npr.org/2026/06/03/nx-s1-5844793/ukrainian-drones-hit-st-petersburg
+20:50:49 | DEBUG   | fact_checker.sources.rss | France 24: google news search putin is dead
+20:50:50 | DEBUG   | fact_checker.sources.rss | DW: google news search putin is dead
+20:50:50 | DEBUG   | fact_checker.sources.rss | Euronews: google news search putin is dead
+20:50:50 | DEBUG   | fact_checker.sources.rss | Politico: google news search putin is dead
+20:50:50 | DEBUG   | fact_checker.sources.rss | Associated Press: loaded 0 feed item(s), 101 search item(s)
+20:50:50 | DEBUG   | fact_checker.sources.rss | Associated Press: loading article text score=0.07 url=https://news.google.com/rss/articles/CBMipAFBVV95cUxNb0RhcGJDWS12X3Z5MkNFUlRmRUtld1hMc0dkODJkVXROQjFVbTRDSUQwcXlvbGdCRlA0R0lEMWpJX0FaRnBhQnBzbWtJMjJVb0JCRjI4MXJPckhBYjV4TmJwOTByM0duRnNUYzltdVJxNVZqWklNdjR3OXVvUjU2LXF2ZFpIV3RHLXc4R3JTVmxCRVNuS0kybS1ZZ01WOGxqVV9Fdw?oc=5
+20:50:50 | DEBUG   | fact_checker.sources.rss | NPR: article text chars=3352 title=Ukrainian drones strike a St. Petersburg oil terminal ahead of Putin visit
+20:50:50 | DEBUG   | fact_checker.sources.rss | ABC News: loading feed https://abcnews.go.com/abcnews/topstories
+20:50:50 | INFO    | fact_checker.pipeline | NPR returned 1 relevant article(s)
+20:50:50 | DEBUG   | fact_checker.sources.rss | CBS News: google news search putin is dead
+20:50:51 | DEBUG   | fact_checker.sources.rss | France 24: google news search "putin is dead"
+20:50:51 | DEBUG   | fact_checker.sources.rss | DW: google news search "putin is dead"
+20:50:51 | DEBUG   | fact_checker.sources.rss | Euronews: google news search "putin is dead"
+20:50:51 | DEBUG   | fact_checker.sources.rss | The New York Times: article text chars=832 title=Putin Blames Frustration Over Ukraine Talks on ‘Inflated Expectations’ - The New York Times
+20:50:51 | DEBUG   | fact_checker.sources.rss | NBC News: loading feed https://feeds.nbcnews.com/nbcnews/public/news
+20:50:51 | INFO    | fact_checker.pipeline | The New York Times returned 1 relevant article(s)
+20:50:51 | DEBUG   | fact_checker.sources.rss | Politico: google news search "putin is dead"
+20:50:51 | DEBUG   | fact_checker.sources.rss | Associated Press: article text chars=832 title=Leaders of ASEAN member states to meet with Putin at June summit in Russia - AP News
+20:50:51 | INFO    | fact_checker.pipeline | Associated Press returned 1 relevant article(s)
+20:50:51 | DEBUG   | fact_checker.sources.rss | France 24: google news search "putin dead"
+20:50:52 | DEBUG   | fact_checker.sources.rss | CBS News: google news search "putin is dead"
+20:50:52 | DEBUG   | fact_checker.sources.rss | DW: google news search "putin dead"
+20:50:52 | DEBUG   | fact_checker.sources.rss | Euronews: google news search "putin dead"
+20:50:52 | DEBUG   | fact_checker.sources.rss | NBC News: google news search putin is dead
+20:50:52 | DEBUG   | fact_checker.sources.rss | ABC News: google news search putin is dead
+20:50:52 | DEBUG   | fact_checker.sources.rss | Politico: google news search "putin dead"
+20:50:52 | DEBUG   | fact_checker.sources.rss | France 24: google news search "putin died"
+20:50:52 | DEBUG   | fact_checker.sources.rss | DW: google news search "putin died"
+20:50:52 | DEBUG   | fact_checker.sources.rss | Euronews: google news search "putin died"
+20:50:52 | DEBUG   | fact_checker.sources.rss | CBS News: google news search "putin dead"
+20:50:53 | DEBUG   | fact_checker.sources.rss | Politico: google news search "putin died"
+20:50:53 | DEBUG   | fact_checker.sources.rss | ABC News: google news search "putin is dead"
+20:50:53 | DEBUG   | fact_checker.sources.rss | NBC News: google news search "putin is dead"
+20:50:53 | DEBUG   | fact_checker.sources.rss | France 24: google news search "putin death"
+20:50:53 | DEBUG   | fact_checker.sources.rss | DW: google news search "putin death"
+20:50:53 | DEBUG   | fact_checker.sources.rss | CBS News: google news search "putin died"
+20:50:53 | DEBUG   | fact_checker.sources.rss | Euronews: google news search "putin death"
+20:50:53 | DEBUG   | fact_checker.sources.rss | Politico: google news search "putin death"
+20:50:54 | DEBUG   | fact_checker.sources.rss | ABC News: google news search "putin dead"
+20:50:54 | DEBUG   | fact_checker.sources.rss | NBC News: google news search "putin dead"
+20:50:54 | DEBUG   | fact_checker.sources.rss | France 24: google news search "putin death rumors"
+20:50:54 | DEBUG   | fact_checker.sources.rss | Euronews: google news search "putin death rumors"
+20:50:54 | DEBUG   | fact_checker.sources.rss | DW: google news search "putin death rumors"
+20:50:54 | DEBUG   | fact_checker.sources.rss | CBS News: google news search "putin death"
+20:50:54 | DEBUG   | fact_checker.sources.rss | Politico: google news search "putin death rumors"
+20:50:54 | DEBUG   | fact_checker.sources.rss | ABC News: google news search "putin died"
+20:50:54 | DEBUG   | fact_checker.sources.rss | NBC News: google news search "putin died"
+20:50:55 | DEBUG   | fact_checker.sources.rss | France 24: google news search "putin death hoax"
+20:50:55 | DEBUG   | fact_checker.sources.rss | Euronews: google news search "putin death hoax"
+20:50:55 | DEBUG   | fact_checker.sources.rss | DW: google news search "putin death hoax"
+20:50:55 | DEBUG   | fact_checker.sources.rss | CBS News: google news search "putin death rumors"
+20:50:55 | DEBUG   | fact_checker.sources.rss | Politico: google news search "putin death hoax"
+20:50:55 | DEBUG   | fact_checker.sources.rss | ABC News: google news search "putin death"
+20:50:55 | DEBUG   | fact_checker.sources.rss | NBC News: google news search "putin death"
+20:50:55 | DEBUG   | fact_checker.sources.rss | France 24: google news search "is putin alive"
+20:50:55 | DEBUG   | fact_checker.sources.rss | DW: google news search "is putin alive"
+20:50:55 | DEBUG   | fact_checker.sources.rss | CBS News: google news search "putin death hoax"
+20:50:56 | DEBUG   | fact_checker.sources.rss | Euronews: google news search "is putin alive"
+20:50:56 | DEBUG   | fact_checker.sources.rss | Politico: google news search "is putin alive"
+20:50:56 | DEBUG   | fact_checker.sources.rss | ABC News: google news search "putin death rumors"
+20:50:56 | DEBUG   | fact_checker.sources.rss | NBC News: google news search "putin death rumors"
+20:50:56 | DEBUG   | fact_checker.sources.rss | France 24: loaded 24 feed item(s), 105 search item(s)
+20:50:56 | DEBUG   | fact_checker.sources.rss | France 24: loading article text score=0.07 url=https://news.google.com/rss/articles/CBMikwFBVV95cUxQRFFWNnhGRWM0d3FPY1hTWUNNYnFsTTVlT0hJb1VlNmxrSXVCVGxqTEkzVGtuUzlLaFEtNi1XV3JaWVJGNDVJeWdDd1ZhUEFWZExSeTFUS0RpU0NPanZGYXZpR0VQajBNaHRhalB5am9jcW5pN2hNTHA1aHQweDdvN0RFSnU0RW1RTzFlVGdieml1ZlU?oc=5
+20:50:56 | DEBUG   | fact_checker.sources.rss | DW: loaded 142 feed item(s), 110 search item(s)
+20:50:56 | DEBUG   | fact_checker.sources.rss | DW: loading article text score=0.07 url=https://www.dw.com/en/how-china-became-russia-s-economic-lifeline/a-77193402?maca=en-rss-en-all-1573-xml-mrss
+20:50:56 | DEBUG   | fact_checker.sources.rss | Euronews: loaded 50 feed item(s), 110 search item(s)
+20:50:56 | DEBUG   | fact_checker.sources.rss | Euronews: loading article text score=0.07 url=https://news.google.com/rss/articles/CBMiggFBVV95cUxPLUZpMWw2VGZpdzhETkUyTldWTVNKZXdUaDlsblhPaFp2ajFYUVQ4S3g0RlQwN05ZM0MyRW14QnUxYWxFRXFXY0ozeVd5TE1Db2FMUFNFOXZpczhBeV85QVI0Z1VQMlJGWGN0bTJxVS1UZnVmUURpblFXbzFUcVFmdlp3?oc=5
+20:50:56 | DEBUG   | fact_checker.sources.rss | CBS News: google news search "is putin alive"
+20:50:56 | DEBUG   | fact_checker.sources.rss | Politico: loaded 30 feed item(s), 105 search item(s)
+20:50:56 | DEBUG   | fact_checker.sources.rss | Politico: loading article text score=0.07 url=https://news.google.com/rss/articles/CBMirwFBVV95cUxNZXpPRWkyMDF6cDdfRDhmbzZUZUZhZ2FlbGhwQzRlSERvTzBCVjBMN3R3RzQ4WEF1MzBKSzFqZm8xZDJnMWczNHdLbnA5Q0NpODNDWDZHaGluTERyVGwwakpHT19JWTZSbVZJcEZHZmNhUm1XZTFZcnM3YjdHN3JaTFZSRGEtZXJrcU56YV9NRUlfYkdKYXdUU0lJVktncEhzTFhxd09RNHJhRnBZaWdr?oc=5
+20:50:56 | DEBUG   | fact_checker.sources.rss | ABC News: google news search "putin death hoax"
+20:50:57 | DEBUG   | fact_checker.sources.rss | NBC News: google news search "putin death hoax"
+20:50:57 | DEBUG   | fact_checker.sources.rss | CBS News: loaded 30 feed item(s), 105 search item(s)
+20:50:57 | DEBUG   | fact_checker.sources.rss | CBS News: loading article text score=0.07 url=https://news.google.com/rss/articles/CBMifkFVX3lxTE56QVNBcnJhc2xzY0JVaDJVb2ZiX21FWmkwSFQ4ZGJqLWdvZ2dwc1EyWFhsb2o1WEFidjVEdndmc25CYi1PeWZBWnVac2syY3RZeTNFTXBsX25MN3ByWTdxQm9qU2dwMWFrWFUzTFF0Y2ZtNHg5eWc5UXFoLTdmUdIBgwFBVV95cUxQVDliT2dxSmRSYlk5SGk2ZVFKbkFqNElscFJYbXZnWWJmbjhmaFpmci12b1hjS1lqa0VYU3ZQVXhDeWhyNHJJYzl4QnhrbmltdTlocmg1WGpFZGp0NEJSaGN0QWZmMERHWGJ6aFEtVEJBWkV0d1Y2ZXRqVzVNQXhrQndmdw?oc=5
+20:50:57 | DEBUG   | fact_checker.sources.rss | France 24: article text chars=832 title=Falsehoods swirl around Trump-Putin summit - France 24
+20:50:57 | INFO    | fact_checker.pipeline | France 24 returned 1 relevant article(s)
+20:50:57 | DEBUG   | fact_checker.sources.rss | ABC News: google news search "is putin alive"
+20:50:57 | DEBUG   | fact_checker.sources.rss | NBC News: google news search "is putin alive"
+20:50:57 | DEBUG   | fact_checker.sources.rss | DW: article text chars=6002 title=How China became Russia's economic lifeline
+20:50:57 | INFO    | fact_checker.pipeline | DW returned 1 relevant article(s)
+20:50:58 | DEBUG   | fact_checker.sources.rss | Euronews: article text chars=832 title=Trump and Putin's Alaska Summit in photos - Euronews.com
+20:50:58 | INFO    | fact_checker.pipeline | Euronews returned 1 relevant article(s)
+20:50:58 | DEBUG   | fact_checker.sources.rss | Politico: article text chars=832 title=Playbook: What comes next after the Trump-Putin summit - Politico
+20:50:58 | INFO    | fact_checker.pipeline | Politico returned 1 relevant article(s)
+20:50:58 | DEBUG   | fact_checker.sources.rss | ABC News: loaded 25 feed item(s), 2 search item(s)
+20:50:58 | INFO    | fact_checker.pipeline | ABC News returned 0 relevant article(s)
+20:50:58 | DEBUG   | fact_checker.sources.rss | NBC News: loaded 25 feed item(s), 104 search item(s)
+20:50:58 | DEBUG   | fact_checker.sources.rss | NBC News: loading article text score=0.07 url=https://news.google.com/rss/articles/CBMigwFBVV95cUxOT0ZTR0lpWC1LODhnUzBfWE5JaTZJQUtUY0c0Y0x4THg5UjlUOGVoYXJQdTFvTWtpNi1oeGNpaDJrSjVpUTlLcFN6WEcza1hLZE1BZGZnWTVqdGFKOGo2c3ZTbVpIQjVKOHZiUDVfbkZHbnN2S1hMMmlGWFhjM0MzekVQYw?oc=5
+20:50:58 | DEBUG   | fact_checker.sources.rss | CBS News: article text chars=832 title=Zelenskyy says Trump-Putin summit will achieve nothing, vows Ukraine will not give up land - CBS News
+20:50:58 | INFO    | fact_checker.pipeline | CBS News returned 1 relevant article(s)
+20:50:59 | DEBUG   | fact_checker.sources.rss | NBC News: article text chars=832 title=In a rare move, Putin speaks English - NBC News
+20:50:59 | INFO    | fact_checker.pipeline | NBC News returned 1 relevant article(s)
+20:51:01 | WARNING | fact_checker.ollama_client | Embedding model 'nomic-embed-text' unavailable (404 Client Error: Not Found for url: http://localhost:11434/api/embed). Falling back to keyword relevance. Run `ollama pull nomic-embed-text` to enable semantic matching.
+20:51:01 | INFO    | fact_checker.ollama_client | Deterministic semantic filter kept 8/9 article(s)
+20:51:01 | INFO    | fact_checker.ollama_client | Deterministic keep [refutes 0.90] The New York Times: Putin Blames Frustration Over Ukraine Talks on ‘Inflated Expectations’ - The New York Times
+20:51:01 | INFO    | fact_checker.ollama_client | Deterministic keep [refutes 0.90] Associated Press: Leaders of ASEAN member states to meet with Putin at June summit in Russia - AP News
+20:51:01 | INFO    | fact_checker.ollama_client | Deterministic keep [refutes 0.90] France 24: Falsehoods swirl around Trump-Putin summit - France 24
+20:51:01 | INFO    | fact_checker.ollama_client | Deterministic keep [refutes 0.90] DW: How China became Russia's economic lifeline
+20:51:01 | INFO    | fact_checker.ollama_client | Deterministic keep [refutes 0.90] Euronews: Trump and Putin's Alaska Summit in photos - Euronews.com
+20:51:01 | INFO    | fact_checker.ollama_client | Deterministic keep [refutes 0.90] Politico: Playbook: What comes next after the Trump-Putin summit - Politico
+20:51:01 | INFO    | fact_checker.ollama_client | Deterministic keep [refutes 0.90] CBS News: Zelenskyy says Trump-Putin summit will achieve nothing, vows Ukraine will not give up land - CBS News
+20:51:01 | INFO    | fact_checker.ollama_client | Deterministic keep [refutes 0.90] NBC News: In a rare move, Putin speaks English - NBC News
+20:51:38 | DEBUG   | fact_checker.ollama_client | Raw relevance response: {
+  "articles": [
+    {
+      "id": 1,
+      "relation": "unrelated",
+      "score": 0.0,
+      "reason": "Article discusses cookie settings and has no relation to Putin's death."
+    },
+    {
+      "id": 2,
+      "relation": "unrelated",
+      "score": 0.0,
+      "reason": "Article mentions Putin meeting with ASEAN leaders, but does not discuss his death."
+    },
+    {
+      "id": 3,
+      "relation": "refutes",
+      "score": 1.0,
+      "reason": "Article discusses falsehoods surrounding Trump-Putin summit, implying Putin is alive and active."
+    },
+    {
+      "id": 4,
+      "relation": "unrelated",
+      "score": 0.0,
+      "reason": "Article discusses Russia-China economic relations and has no relation to Putin's death."
+    },
+    {
+      "id": 5,
+      "relation": "refutes",
+      "score": 1.0,
+      "reason": "Article shows photos of Trump-Putin summit, implying Putin is alive and meeting with other leaders."
+    },
+    {
+      "id": 6,
+      "relation": "unrelated",
+      "score": 0.0,
+      "reason": "Article discusses potential outcomes of Trump-Putin summit, but does not discuss Putin's death."
+    },
+    {
+      "id": 7,
+      "relation": "refutes",
+      "score": 1.0,
+      "reason": "Article quotes Zelenskyy saying Trump-Putin summit will achieve nothing, implying Putin is alive and active in politics."
+    },
+    {
+      "id": 8,
+      "relation": "unrelated",
+      "score": 0.0,
+      "reason": "Article discusses Putin speaking English, but does not discuss his death."
+    }
+  ]
+}
+20:51:38 | INFO    | fact_checker.ollama_client | Semantic filter kept 3/8 article(s)
+20:51:38 | INFO    | fact_checker.ollama_client | Kept [refutes 1.00] France 24: Falsehoods swirl around Trump-Putin summit - France 24
+20:51:38 | INFO    | fact_checker.ollama_client | Kept [refutes 1.00] Euronews: Trump and Putin's Alaska Summit in photos - Euronews.com
+20:51:38 | INFO    | fact_checker.ollama_client | Kept [refutes 1.00] CBS News: Zelenskyy says Trump-Putin summit will achieve nothing, vows Ukraine will not give up land - CBS News
+20:51:38 | INFO    | fact_checker.pipeline | Using deterministic verdict because articles only refute a death claim.
+20:51:38 | DEBUG   | fact_checker.db | Saving fact into SQLite database: C:\Users\2005s\PycharmProjects\coursework\facts.sqlite3
+20:51:38 | INFO    | fact_checker.pipeline | Saved checked fact to database with id=16
+20:51:38 | INFO    | __main__ | HTTP 127.0.0.1 - "POST /api/check HTTP/1.1" 200 -
+20:52:54 | INFO    | __main__ | POST /api/check received from browser
+20:52:54 | INFO    | __main__ | GUI request: claim='fireworks factory explodes in malta' model=llama3.1 per_source_limit=1
+20:52:54 | INFO    | fact_checker.pipeline | Starting fact check: fireworks factory explodes in malta
+20:52:54 | INFO    | fact_checker.pipeline | Collecting articles from 15 sources
+20:52:54 | DEBUG   | fact_checker.sources.rss | BBC News: loading feed https://feeds.bbci.co.uk/news/rss.xml
+20:52:54 | DEBUG   | fact_checker.sources.rss | Sky News: loading feed https://feeds.skynews.com/feeds/rss/world.xml
+20:52:54 | DEBUG   | fact_checker.sources.rss | Associated Press: loading feed https://apnews.com/hub/ap-top-news?output=rss
+20:52:54 | DEBUG   | fact_checker.sources.rss | CNN: loading feed http://rss.cnn.com/rss/edition.rss
+20:52:54 | DEBUG   | fact_checker.sources.rss | The New York Times: loading feed https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml
+20:52:54 | DEBUG   | fact_checker.sources.rss | The Guardian: loading feed https://www.theguardian.com/world/rss
+20:52:54 | DEBUG   | fact_checker.sources.rss | Al Jazeera: loading feed https://www.aljazeera.com/xml/rss/all.xml
+20:52:54 | DEBUG   | fact_checker.sources.rss | NPR: loading feed https://feeds.npr.org/1001/rss.xml
+20:52:55 | DEBUG   | fact_checker.sources.rss | CNN: google news search fireworks factory explodes in malta
+20:52:55 | DEBUG   | fact_checker.sources.rss | NPR: google news search fireworks factory explodes in malta
+20:52:55 | DEBUG   | fact_checker.sources.rss | BBC News: google news search fireworks factory explodes in malta
+20:52:55 | DEBUG   | fact_checker.sources.rss | Al Jazeera: google news search fireworks factory explodes in malta
+20:52:55 | DEBUG   | fact_checker.sources.rss | The New York Times: google news search fireworks factory explodes in malta
+20:52:55 | DEBUG   | fact_checker.sources.rss | Sky News: google news search fireworks factory explodes in malta
+20:52:55 | DEBUG   | fact_checker.sources.rss | The Guardian: google news search fireworks factory explodes in malta
+20:52:56 | DEBUG   | fact_checker.sources.rss | CNN: google news search fireworks factory explodes malta
+20:52:56 | DEBUG   | fact_checker.sources.rss | NPR: google news search fireworks factory explodes malta
+20:52:56 | DEBUG   | fact_checker.sources.rss | Sky News: google news search fireworks factory explodes malta
+20:52:56 | DEBUG   | fact_checker.sources.rss | Associated Press: google news search fireworks factory explodes in malta
+20:52:56 | DEBUG   | fact_checker.sources.rss | The Guardian: google news search fireworks factory explodes malta
+20:52:56 | DEBUG   | fact_checker.sources.rss | BBC News: google news search fireworks factory explodes malta
+20:52:56 | DEBUG   | fact_checker.sources.rss | The New York Times: google news search fireworks factory explodes malta
+20:52:56 | DEBUG   | fact_checker.sources.rss | Al Jazeera: google news search fireworks factory explodes malta
+20:52:57 | DEBUG   | fact_checker.sources.rss | Associated Press: google news search fireworks factory explodes malta
+20:52:57 | DEBUG   | fact_checker.sources.rss | CNN: loaded 50 feed item(s), 124 search item(s)
+20:52:57 | DEBUG   | fact_checker.sources.rss | CNN: loading article text score=0.75 url=https://news.google.com/rss/articles/CBMingFBVV95cUxPUm5RQ1d4d1U5NnRlSHk2V3lhdlBCYzZWV2t3dmY4RE81cXRiaGtNMzZ1UVZ3TGNUQTNBTkJSU1dDbjZ6clZXSWpwX0JWOG0xWm9XaXJNb24wdWg4bDRlbjctYVp1VUR5dWl2MVpEQkZGc0l1eTY4OUloVGlyLTV4LVNhVlpsZG5MUE56Ml9ZTjhuY0Y0cmlIczFnUm1QZw?oc=5
+20:52:57 | DEBUG   | fact_checker.sources.rss | Sky News: loaded 6 feed item(s), 0 search item(s)
+20:52:57 | DEBUG   | fact_checker.sources.rss | DW: loading feed https://rss.dw.com/xml/rss-en-all
+20:52:57 | INFO    | fact_checker.pipeline | Sky News returned 0 relevant article(s)
+20:52:57 | DEBUG   | fact_checker.sources.rss | The Guardian: loaded 45 feed item(s), 23 search item(s)
+20:52:57 | DEBUG   | fact_checker.sources.rss | The Guardian: loading article text score=0.75 url=https://news.google.com/rss/articles/CBMipwFBVV95cUxPWUxUbkdvNEo4cUUxZ1c4Wm9yOFJZNkpneWtYZVBIS21zc3FsU1poLWhwOWlKXzlHRlhuRFJfUzZQa21tVG9KcW44c255TlFuR0VUNEpnT205dHJxTmxCQ0tuYzVSRGN5dURZSGl1LWZ3RU9FclBRaTNuWlFCVEZqaUlzZVQ3UjFjT3k2dm81aTduaWk5emlmbzZtY2N6dDMxMkFBYnlLaw?oc=5
+20:52:57 | DEBUG   | fact_checker.sources.rss | NPR: loaded 10 feed item(s), 0 search item(s)
+20:52:57 | DEBUG   | fact_checker.sources.rss | France 24: loading feed https://www.france24.com/en/rss
+20:52:57 | INFO    | fact_checker.pipeline | NPR returned 0 relevant article(s)
+20:52:57 | DEBUG   | fact_checker.sources.rss | The New York Times: loaded 17 feed item(s), 16 search item(s)
+20:52:57 | DEBUG   | fact_checker.sources.rss | Euronews: loading feed https://www.euronews.com/rss?level=theme&name=news
+20:52:57 | INFO    | fact_checker.pipeline | The New York Times returned 0 relevant article(s)
+20:52:57 | DEBUG   | fact_checker.sources.rss | Al Jazeera: loaded 25 feed item(s), 200 search item(s)
+20:52:57 | DEBUG   | fact_checker.sources.rss | Al Jazeera: loading article text score=0.75 url=https://news.google.com/rss/articles/CBMilgFBVV95cUxQZlRrRzUyZlBqT2M4dGRWN2lnUEQzcVk2dVZsX05ZVmUzODJYd3BiTGlNOWVxNFVyN0h5V3FaTGo5X3M1eUlfNnVrV0xNVXhKWHZqQTR2bHhrSzhDSlBwLWR6VjhfRlVGVjViczRZcUNNLXpvZF9xT3VfY0hJZDdFR3FVeTlyNUZ0NV9QeG1oZm9UbkFwQUHSAZsBQVVfeXFMT3pyRW0xaE1XenlwLU5UanJma0ZFc3U3VXVJMV83OUtCVEt5QVJCWkloTEo4R05HTjVZNGF4dWZRSGRDWS11Z1RaUnRsc2hVR1FKYjdWZ0ttQkhwN1AwY29uejgtN3hhUUh1amlXVFdrSXdGZ0tlVFluY0FlZnY4d0swLW55cTEzNTBFRU5Gc2tJZnNxVjBOUFBpcjg?oc=5
+20:52:57 | DEBUG   | fact_checker.sources.rss | BBC News: loaded 34 feed item(s), 200 search item(s)
+20:52:57 | DEBUG   | fact_checker.sources.rss | BBC News: loading article text score=0.75 url=https://news.google.com/rss/articles/CBMiV0FVX3lxTE8yN2k2cnRUaWpibGk5WDVPRF9XWXBaRDI1NUppejhPUHppMXAwR0MycGUydDRJSC1raEJTLWNKS2h3dGV4OGdRUE9TNkJhd2p2NGkzWUd1SQ?oc=5
+20:52:58 | DEBUG   | fact_checker.sources.rss | France 24: google news search fireworks factory explodes in malta
+20:52:58 | DEBUG   | fact_checker.sources.rss | DW: google news search fireworks factory explodes in malta
+20:52:58 | DEBUG   | fact_checker.sources.rss | Euronews: google news search fireworks factory explodes in malta
+20:52:59 | DEBUG   | fact_checker.sources.rss | CNN: article text chars=832 title=Explosion rocks fireworks factory in Malta - CNN
+20:52:59 | DEBUG   | fact_checker.sources.rss | Politico: loading feed https://rss.politico.com/politics-news.xml
+20:52:59 | INFO    | fact_checker.pipeline | CNN returned 1 relevant article(s)
+20:52:59 | DEBUG   | fact_checker.sources.rss | DW: google news search fireworks factory explodes malta
+20:52:59 | DEBUG   | fact_checker.sources.rss | The Guardian: article text chars=832 title=Explosion at Malta fireworks factory sends plumes of smoke into air – video - The Guardian
+20:52:59 | DEBUG   | fact_checker.sources.rss | CBS News: loading feed https://www.cbsnews.com/latest/rss/main
+20:52:59 | DEBUG   | fact_checker.sources.rss | Associated Press: loaded 0 feed item(s), 1 search item(s)
+20:52:59 | INFO    | fact_checker.pipeline | The Guardian returned 1 relevant article(s)
+20:52:59 | DEBUG   | fact_checker.sources.rss | ABC News: loading feed https://abcnews.go.com/abcnews/topstories
+20:52:59 | INFO    | fact_checker.pipeline | Associated Press returned 0 relevant article(s)
+20:52:59 | DEBUG   | fact_checker.sources.rss | Al Jazeera: article text chars=832 title=Huge explosion at Malta fireworks factory - Al Jazeera
+20:52:59 | DEBUG   | fact_checker.sources.rss | BBC News: article text chars=832 title=Watch: Explosion at fireworks factory in Malta - BBC
+20:52:59 | DEBUG   | fact_checker.sources.rss | NBC News: loading feed https://feeds.nbcnews.com/nbcnews/public/news
+20:52:59 | DEBUG   | fact_checker.sources.rss | France 24: google news search fireworks factory explodes malta
+20:52:59 | INFO    | fact_checker.pipeline | Al Jazeera returned 1 relevant article(s)
+20:52:59 | INFO    | fact_checker.pipeline | BBC News returned 1 relevant article(s)
+20:52:59 | DEBUG   | fact_checker.sources.rss | Politico: google news search fireworks factory explodes in malta
+20:52:59 | DEBUG   | fact_checker.sources.rss | Euronews: google news search fireworks factory explodes malta
+20:52:59 | DEBUG   | fact_checker.sources.rss | DW: loaded 142 feed item(s), 4 search item(s)
+20:52:59 | INFO    | fact_checker.pipeline | DW returned 0 relevant article(s)
+20:53:00 | DEBUG   | fact_checker.sources.rss | CBS News: google news search fireworks factory explodes in malta
+20:53:00 | DEBUG   | fact_checker.sources.rss | NBC News: google news search fireworks factory explodes in malta
+20:53:00 | DEBUG   | fact_checker.sources.rss | France 24: loaded 24 feed item(s), 84 search item(s)
+20:53:00 | DEBUG   | fact_checker.sources.rss | France 24: loading article text score=0.75 url=https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSlhaa3Z3YXpmRm01dlhmRHpMRHljSUFkZ09QYVQ5bVUwcVV0VzdMT3didm5tcEhGX2hNeWxRRTlvZGotOXc1MHpqVkZfUHdwRlcyQlpjYW4xckVOZDlwT0F4blRlbVp1VVMzZFNLUmlsQ2s2OTdiYmstZS1rTlRKTEJZWDZ5Rk1T?oc=5
+20:53:00 | DEBUG   | fact_checker.sources.rss | Politico: google news search fireworks factory explodes malta
+20:53:00 | DEBUG   | fact_checker.sources.rss | ABC News: google news search fireworks factory explodes in malta
+20:53:00 | DEBUG   | fact_checker.sources.rss | CBS News: google news search fireworks factory explodes malta
+20:53:00 | DEBUG   | fact_checker.sources.rss | NBC News: google news search fireworks factory explodes malta
+20:53:00 | DEBUG   | fact_checker.sources.rss | Euronews: loaded 50 feed item(s), 200 search item(s)
+20:53:00 | DEBUG   | fact_checker.sources.rss | Euronews: loading article text score=0.75 url=https://news.google.com/rss/articles/CBMiyAFBVV95cUxObWlPanR0VVRlRVJiN2twTk13Z0dMTndsdlNNd1pscHhaUjFYZ1IwQ25uWlAwLUVSZEY4YnFtUlQ5UlRFcmVQWFZHSFh5SWdZQXRRT3d0QmhOQ2x3VVAzZHBxUnE4VGQyeUw5RW9acGR4Z3MtaEVhenNORE91cy03cjN5dGpLcFktWjV5YzFVX24wQkx3VEtoTldmM3lDUmFHTkFRWXNqTWZlTGpsTXBDT1pQbzVvRHpZY0lVNGVYV0w2R0JmTUFhTg?oc=5
+20:53:01 | DEBUG   | fact_checker.sources.rss | Politico: loaded 30 feed item(s), 0 search item(s)
+20:53:01 | INFO    | fact_checker.pipeline | Politico returned 0 relevant article(s)
+20:53:01 | DEBUG   | fact_checker.sources.rss | ABC News: google news search fireworks factory explodes malta
+20:53:01 | DEBUG   | fact_checker.sources.rss | NBC News: loaded 25 feed item(s), 2 search item(s)
+20:53:01 | INFO    | fact_checker.pipeline | NBC News returned 0 relevant article(s)
+20:53:01 | DEBUG   | fact_checker.sources.rss | France 24: article text chars=832 title=Malta: Explosion at a fireworks factory - France 24
+20:53:01 | DEBUG   | fact_checker.sources.rss | CBS News: loaded 30 feed item(s), 2 search item(s)
+20:53:01 | INFO    | fact_checker.pipeline | France 24 returned 1 relevant article(s)
+20:53:01 | INFO    | fact_checker.pipeline | CBS News returned 0 relevant article(s)
+20:53:01 | DEBUG   | fact_checker.sources.rss | ABC News: loaded 25 feed item(s), 0 search item(s)
+20:53:01 | INFO    | fact_checker.pipeline | ABC News returned 0 relevant article(s)
+20:53:02 | DEBUG   | fact_checker.sources.rss | Euronews: article text chars=832 title=At least two injured in explosion at fireworks factory in northern Malta, police say - Euronews.com
+20:53:02 | INFO    | fact_checker.pipeline | Euronews returned 1 relevant article(s)
+20:53:04 | WARNING | fact_checker.ollama_client | Embedding model 'nomic-embed-text' unavailable (404 Client Error: Not Found for url: http://localhost:11434/api/embed). Falling back to keyword relevance. Run `ollama pull nomic-embed-text` to enable semantic matching.
+20:53:04 | INFO    | fact_checker.ollama_client | Deterministic semantic filter kept 6/6 article(s)
+20:53:04 | INFO    | fact_checker.ollama_client | Deterministic keep [context 0.75] CNN: Explosion rocks fireworks factory in Malta - CNN
+20:53:04 | INFO    | fact_checker.ollama_client | Deterministic keep [context 0.75] The Guardian: Explosion at Malta fireworks factory sends plumes of smoke into air – video - The Guardian
+20:53:04 | INFO    | fact_checker.ollama_client | Deterministic keep [context 0.75] Al Jazeera: Huge explosion at Malta fireworks factory - Al Jazeera
+20:53:04 | INFO    | fact_checker.ollama_client | Deterministic keep [context 0.75] BBC News: Watch: Explosion at fireworks factory in Malta - BBC
+20:53:04 | INFO    | fact_checker.ollama_client | Deterministic keep [context 0.75] France 24: Malta: Explosion at a fireworks factory - France 24
+20:53:04 | INFO    | fact_checker.ollama_client | Deterministic keep [context 0.75] Euronews: At least two injured in explosion at fireworks factory in northern Malta, police say - Euronews.com
+20:53:43 | DEBUG   | fact_checker.ollama_client | Raw relevance response: {
+  "articles": [
+    {
+      "id": 1,
+      "relation": "unrelated",
+      "score": 0.0,
+      "reason": "Cookies and data usage policy does not match the claim about a fireworks factory explosion in Malta."
+    },
+    {
+      "id": 2,
+      "relation": "supports",
+      "score": 1.0,
+      "reason": "Article reports an explosion at a fireworks factory in Malta, matching the exact subject and predicate of the claim."
+    },
+    {
+      "id": 3,
+      "relation": "unrelated",
+      "score": 0.0,
+      "reason": "Cookies and data usage policy does not match the claim about a fireworks factory explosion in Malta."
+    },
+    {
+      "id": 4,
+      "relation": "unrelated",
+      "score": 0.0,
+      "reason": "Cookies and data usage policy does not match the claim about a fireworks factory explosion in Malta."
+    },
+    {
+      "id": 5,
+      "relation": "unrelated",
+      "score": 0.0,
+      "reason": "Cookies and data usage policy does not match the claim about a fireworks factory explosion in Malta."
+    },
+    {
+      "id": 6,
+      "relation": "supports",
+      "score": 1.0,
+      "reason": "Article reports an explosion at a fireworks factory in northern Malta, matching the exact subject and predicate of the claim."
+    }
+  ]
+}
+20:53:43 | INFO    | fact_checker.ollama_client | Semantic filter kept 2/6 article(s)
+20:53:43 | INFO    | fact_checker.ollama_client | Kept [supports 1.00] The Guardian: Explosion at Malta fireworks factory sends plumes of smoke into air – video - The Guardian
+20:53:43 | INFO    | fact_checker.ollama_client | Kept [supports 1.00] Euronews: At least two injured in explosion at fireworks factory in northern Malta, police say - Euronews.com
+20:53:43 | INFO    | fact_checker.pipeline | Collected 2 source articles. Sending to Ollama.
+20:53:43 | INFO    | fact_checker.ollama_client | Calling Ollama model=llama3.1 url=http://localhost:11434 with 2 article(s)
+20:53:54 | DEBUG   | fact_checker.ollama_client | Raw Ollama response: {
+  "verdict": "true",
+  "verified_story": "A fireworks factory in Malta exploded, injuring at least two people.",
+  "confidence": 1.0,
+  "agreed_points": [
+    "An explosion occurred at a fireworks factory in Malta.",
+    "At least two people were injured in the explosion."
+  ],
+  "disputed_points": [],
+  "missing_context": []
+}
+20:53:54 | INFO    | fact_checker.pipeline | Ollama returned verdict=true confidence=1.00
+20:53:54 | DEBUG   | fact_checker.db | Saving fact into SQLite database: C:\Users\2005s\PycharmProjects\coursework\facts.sqlite3
+20:53:54 | INFO    | fact_checker.pipeline | Saved checked fact to database with id=17
+20:53:54 | INFO    | __main__ | HTTP 127.0.0.1 - "POST /api/check HTTP/1.1" 200 -
+20:54:14 | INFO    | __main__ | POST /api/check received from browser
+20:54:14 | INFO    | __main__ | GUI request: claim='fireworks factory explodes in kiew' model=llama3.1 per_source_limit=1
+20:54:14 | INFO    | fact_checker.pipeline | Starting fact check: fireworks factory explodes in kiew
+20:54:14 | INFO    | fact_checker.pipeline | Collecting articles from 15 sources
+20:54:14 | DEBUG   | fact_checker.sources.rss | BBC News: loading feed https://feeds.bbci.co.uk/news/rss.xml
+20:54:14 | DEBUG   | fact_checker.sources.rss | Sky News: loading feed https://feeds.skynews.com/feeds/rss/world.xml
+20:54:14 | DEBUG   | fact_checker.sources.rss | Associated Press: loading feed https://apnews.com/hub/ap-top-news?output=rss
+20:54:14 | DEBUG   | fact_checker.sources.rss | CNN: loading feed http://rss.cnn.com/rss/edition.rss
+20:54:14 | DEBUG   | fact_checker.sources.rss | The New York Times: loading feed https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml
+20:54:14 | DEBUG   | fact_checker.sources.rss | The Guardian: loading feed https://www.theguardian.com/world/rss
+20:54:14 | DEBUG   | fact_checker.sources.rss | Al Jazeera: loading feed https://www.aljazeera.com/xml/rss/all.xml
+20:54:14 | DEBUG   | fact_checker.sources.rss | NPR: loading feed https://feeds.npr.org/1001/rss.xml
+20:54:15 | DEBUG   | fact_checker.sources.rss | CNN: google news search fireworks factory explodes in kiew
+20:54:15 | DEBUG   | fact_checker.sources.rss | Al Jazeera: google news search fireworks factory explodes in kiew
+20:54:15 | DEBUG   | fact_checker.sources.rss | BBC News: google news search fireworks factory explodes in kiew
+20:54:15 | DEBUG   | fact_checker.sources.rss | NPR: google news search fireworks factory explodes in kiew
+20:54:15 | DEBUG   | fact_checker.sources.rss | The New York Times: google news search fireworks factory explodes in kiew
+20:54:16 | DEBUG   | fact_checker.sources.rss | Sky News: google news search fireworks factory explodes in kiew
+20:54:16 | DEBUG   | fact_checker.sources.rss | The Guardian: google news search fireworks factory explodes in kiew
+20:54:16 | DEBUG   | fact_checker.sources.rss | Al Jazeera: google news search fireworks factory explodes kiew
+20:54:16 | DEBUG   | fact_checker.sources.rss | CNN: google news search fireworks factory explodes kiew
+20:54:17 | DEBUG   | fact_checker.sources.rss | Associated Press: google news search fireworks factory explodes in kiew
+20:54:17 | DEBUG   | fact_checker.sources.rss | Sky News: google news search fireworks factory explodes kiew
+20:54:17 | DEBUG   | fact_checker.sources.rss | BBC News: google news search fireworks factory explodes kiew
+20:54:17 | DEBUG   | fact_checker.sources.rss | NPR: google news search fireworks factory explodes kiew
+20:54:17 | DEBUG   | fact_checker.sources.rss | The Guardian: google news search fireworks factory explodes kiew
+20:54:17 | DEBUG   | fact_checker.sources.rss | The New York Times: google news search fireworks factory explodes kiew
+20:54:18 | DEBUG   | fact_checker.sources.rss | Associated Press: google news search fireworks factory explodes kiew
+20:54:18 | DEBUG   | fact_checker.sources.rss | Al Jazeera: loaded 25 feed item(s), 27 search item(s)
+20:54:18 | DEBUG   | fact_checker.sources.rss | DW: loading feed https://rss.dw.com/xml/rss-en-all
+20:54:18 | INFO    | fact_checker.pipeline | Al Jazeera returned 0 relevant article(s)
+20:54:18 | DEBUG   | fact_checker.sources.rss | Sky News: loaded 6 feed item(s), 0 search item(s)
+20:54:18 | DEBUG   | fact_checker.sources.rss | France 24: loading feed https://www.france24.com/en/rss
+20:54:18 | INFO    | fact_checker.pipeline | Sky News returned 0 relevant article(s)
+20:54:18 | DEBUG   | fact_checker.sources.rss | CNN: loaded 50 feed item(s), 136 search item(s)
+20:54:18 | DEBUG   | fact_checker.sources.rss | Euronews: loading feed https://www.euronews.com/rss?level=theme&name=news
+20:54:18 | INFO    | fact_checker.pipeline | CNN returned 0 relevant article(s)
+20:54:18 | DEBUG   | fact_checker.sources.rss | NPR: loaded 10 feed item(s), 50 search item(s)
+20:54:18 | DEBUG   | fact_checker.sources.rss | Politico: loading feed https://rss.politico.com/politics-news.xml
+20:54:18 | INFO    | fact_checker.pipeline | NPR returned 0 relevant article(s)
+20:54:18 | DEBUG   | fact_checker.sources.rss | The Guardian: loaded 45 feed item(s), 169 search item(s)
+20:54:19 | DEBUG   | fact_checker.sources.rss | CBS News: loading feed https://www.cbsnews.com/latest/rss/main
+20:54:19 | DEBUG   | fact_checker.sources.rss | BBC News: loaded 34 feed item(s), 200 search item(s)
+20:54:19 | INFO    | fact_checker.pipeline | The Guardian returned 0 relevant article(s)
+20:54:19 | DEBUG   | fact_checker.sources.rss | ABC News: loading feed https://abcnews.go.com/abcnews/topstories
+20:54:19 | INFO    | fact_checker.pipeline | BBC News returned 0 relevant article(s)
+20:54:19 | DEBUG   | fact_checker.sources.rss | The New York Times: loaded 17 feed item(s), 200 search item(s)
+20:54:19 | DEBUG   | fact_checker.sources.rss | NBC News: loading feed https://feeds.nbcnews.com/nbcnews/public/news
+20:54:19 | INFO    | fact_checker.pipeline | The New York Times returned 0 relevant article(s)
+20:54:19 | DEBUG   | fact_checker.sources.rss | France 24: google news search fireworks factory explodes in kiew
+20:54:19 | DEBUG   | fact_checker.sources.rss | Associated Press: loaded 0 feed item(s), 24 search item(s)
+20:54:19 | INFO    | fact_checker.pipeline | Associated Press returned 0 relevant article(s)
+20:54:19 | DEBUG   | fact_checker.sources.rss | DW: google news search fireworks factory explodes in kiew
+20:54:19 | DEBUG   | fact_checker.sources.rss | Euronews: google news search fireworks factory explodes in kiew
+20:54:19 | DEBUG   | fact_checker.sources.rss | Politico: google news search fireworks factory explodes in kiew
+20:54:20 | DEBUG   | fact_checker.sources.rss | NBC News: google news search fireworks factory explodes in kiew
+20:54:20 | DEBUG   | fact_checker.sources.rss | France 24: google news search fireworks factory explodes kiew
+20:54:20 | DEBUG   | fact_checker.sources.rss | CBS News: google news search fireworks factory explodes in kiew
+20:54:20 | DEBUG   | fact_checker.sources.rss | DW: google news search fireworks factory explodes kiew
+20:54:20 | DEBUG   | fact_checker.sources.rss | Politico: google news search fireworks factory explodes kiew
+20:54:21 | DEBUG   | fact_checker.sources.rss | Euronews: google news search fireworks factory explodes kiew
+20:54:21 | DEBUG   | fact_checker.sources.rss | ABC News: google news search fireworks factory explodes in kiew
+20:54:21 | DEBUG   | fact_checker.sources.rss | France 24: loaded 24 feed item(s), 36 search item(s)
+20:54:21 | INFO    | fact_checker.pipeline | France 24 returned 0 relevant article(s)
+20:54:21 | DEBUG   | fact_checker.sources.rss | DW: loaded 142 feed item(s), 11 search item(s)
+20:54:21 | INFO    | fact_checker.pipeline | DW returned 0 relevant article(s)
+20:54:21 | DEBUG   | fact_checker.sources.rss | NBC News: google news search fireworks factory explodes kiew
+20:54:21 | DEBUG   | fact_checker.sources.rss | CBS News: google news search fireworks factory explodes kiew
+20:54:21 | DEBUG   | fact_checker.sources.rss | Politico: loaded 30 feed item(s), 6 search item(s)
+20:54:21 | INFO    | fact_checker.pipeline | Politico returned 0 relevant article(s)
+20:54:22 | DEBUG   | fact_checker.sources.rss | Euronews: loaded 50 feed item(s), 200 search item(s)
+20:54:22 | INFO    | fact_checker.pipeline | Euronews returned 0 relevant article(s)
+20:54:22 | DEBUG   | fact_checker.sources.rss | ABC News: google news search fireworks factory explodes kiew
+20:54:22 | DEBUG   | fact_checker.sources.rss | NBC News: loaded 25 feed item(s), 71 search item(s)
+20:54:22 | INFO    | fact_checker.pipeline | NBC News returned 0 relevant article(s)
+20:54:23 | DEBUG   | fact_checker.sources.rss | CBS News: loaded 30 feed item(s), 185 search item(s)
+20:54:23 | INFO    | fact_checker.pipeline | CBS News returned 0 relevant article(s)
+20:54:23 | DEBUG   | fact_checker.sources.rss | ABC News: loaded 25 feed item(s), 0 search item(s)
+20:54:23 | INFO    | fact_checker.pipeline | ABC News returned 0 relevant article(s)
+20:54:23 | WARNING | fact_checker.pipeline | Only 0 semantically relevant article(s) found. Returning not_enough_evidence.
+20:54:23 | DEBUG   | fact_checker.db | Saving fact into SQLite database: C:\Users\2005s\PycharmProjects\coursework\facts.sqlite3
+20:54:23 | INFO    | fact_checker.pipeline | Saved checked fact to database with id=18
+20:54:23 | INFO    | __main__ | HTTP 127.0.0.1 - "POST /api/check HTTP/1.1" 200 -
+20:55:51 | INFO    | __main__ | HTTP 127.0.0.1 - "GET / HTTP/1.1" 200 -
+20:55:51 | INFO    | __main__ | HTTP 127.0.0.1 - "GET /web/styles.css HTTP/1.1" 200 -
+20:55:51 | INFO    | __main__ | HTTP 127.0.0.1 - "GET /web/app.js HTTP/1.1" 200 -
+20:56:15 | INFO    | __main__ | POST /api/check received from browser
+20:56:15 | INFO    | __main__ | GUI request: claim='saint petersburg was attacked by russia' model=llama3.1 per_source_limit=1
+20:56:15 | INFO    | fact_checker.pipeline | Starting fact check: saint petersburg was attacked by russia
+20:56:15 | INFO    | fact_checker.pipeline | Collecting articles from 15 sources
+20:56:15 | DEBUG   | fact_checker.sources.rss | BBC News: loading feed https://feeds.bbci.co.uk/news/rss.xml
+20:56:15 | DEBUG   | fact_checker.sources.rss | Sky News: loading feed https://feeds.skynews.com/feeds/rss/world.xml
+20:56:15 | DEBUG   | fact_checker.sources.rss | Associated Press: loading feed https://apnews.com/hub/ap-top-news?output=rss
+20:56:15 | DEBUG   | fact_checker.sources.rss | CNN: loading feed http://rss.cnn.com/rss/edition.rss
+20:56:15 | DEBUG   | fact_checker.sources.rss | The New York Times: loading feed https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml
+20:56:15 | DEBUG   | fact_checker.sources.rss | The Guardian: loading feed https://www.theguardian.com/world/rss
+20:56:15 | DEBUG   | fact_checker.sources.rss | Al Jazeera: loading feed https://www.aljazeera.com/xml/rss/all.xml
+20:56:15 | DEBUG   | fact_checker.sources.rss | NPR: loading feed https://feeds.npr.org/1001/rss.xml
+20:56:16 | DEBUG   | fact_checker.sources.rss | CNN: google news search saint petersburg was attacked by russia
+20:56:17 | DEBUG   | fact_checker.sources.rss | Al Jazeera: google news search saint petersburg was attacked by russia
+20:56:17 | DEBUG   | fact_checker.sources.rss | NPR: google news search saint petersburg was attacked by russia
+20:56:17 | DEBUG   | fact_checker.sources.rss | BBC News: google news search saint petersburg was attacked by russia
+20:56:17 | DEBUG   | fact_checker.sources.rss | The New York Times: google news search saint petersburg was attacked by russia
+20:56:17 | DEBUG   | fact_checker.sources.rss | The Guardian: google news search saint petersburg was attacked by russia
+20:56:17 | DEBUG   | fact_checker.sources.rss | Sky News: google news search saint petersburg was attacked by russia
+20:56:18 | DEBUG   | fact_checker.sources.rss | CNN: google news search saint petersburg attacked russia
+20:56:18 | DEBUG   | fact_checker.sources.rss | Associated Press: google news search saint petersburg was attacked by russia
+20:56:18 | DEBUG   | fact_checker.sources.rss | NPR: google news search saint petersburg attacked russia
+20:56:18 | DEBUG   | fact_checker.sources.rss | Al Jazeera: google news search saint petersburg attacked russia
+20:56:18 | DEBUG   | fact_checker.sources.rss | Sky News: google news search saint petersburg attacked russia
+20:56:19 | DEBUG   | fact_checker.sources.rss | BBC News: google news search saint petersburg attacked russia
+20:56:19 | DEBUG   | fact_checker.sources.rss | The Guardian: google news search saint petersburg attacked russia
+20:56:19 | DEBUG   | fact_checker.sources.rss | The New York Times: google news search saint petersburg attacked russia
+20:56:19 | DEBUG   | fact_checker.sources.rss | Sky News: loaded 6 feed item(s), 0 search item(s)
+20:56:19 | DEBUG   | fact_checker.sources.rss | DW: loading feed https://rss.dw.com/xml/rss-en-all
+20:56:19 | INFO    | fact_checker.pipeline | Sky News returned 0 relevant article(s)
+20:56:20 | DEBUG   | fact_checker.sources.rss | CNN: loaded 50 feed item(s), 200 search item(s)
+20:56:20 | DEBUG   | fact_checker.sources.rss | France 24: loading feed https://www.france24.com/en/rss
+20:56:20 | INFO    | fact_checker.pipeline | CNN returned 0 relevant article(s)
+20:56:20 | DEBUG   | fact_checker.sources.rss | Associated Press: google news search saint petersburg attacked russia
+20:56:20 | DEBUG   | fact_checker.sources.rss | NPR: loaded 10 feed item(s), 200 search item(s)
+20:56:20 | DEBUG   | fact_checker.sources.rss | Euronews: loading feed https://www.euronews.com/rss?level=theme&name=news
+20:56:20 | INFO    | fact_checker.pipeline | NPR returned 0 relevant article(s)
+20:56:20 | DEBUG   | fact_checker.sources.rss | Al Jazeera: loaded 25 feed item(s), 200 search item(s)
+20:56:20 | DEBUG   | fact_checker.sources.rss | Politico: loading feed https://rss.politico.com/politics-news.xml
+20:56:20 | INFO    | fact_checker.pipeline | Al Jazeera returned 0 relevant article(s)
+20:56:20 | DEBUG   | fact_checker.sources.rss | BBC News: loaded 34 feed item(s), 200 search item(s)
+20:56:20 | DEBUG   | fact_checker.sources.rss | CBS News: loading feed https://www.cbsnews.com/latest/rss/main
+20:56:20 | INFO    | fact_checker.pipeline | BBC News returned 0 relevant article(s)
+20:56:21 | DEBUG   | fact_checker.sources.rss | France 24: google news search saint petersburg was attacked by russia
+20:56:21 | DEBUG   | fact_checker.sources.rss | The New York Times: loaded 18 feed item(s), 200 search item(s)
+20:56:21 | DEBUG   | fact_checker.sources.rss | ABC News: loading feed https://abcnews.go.com/abcnews/topstories
+20:56:21 | INFO    | fact_checker.pipeline | The New York Times returned 0 relevant article(s)
+20:56:21 | DEBUG   | fact_checker.sources.rss | The Guardian: loaded 45 feed item(s), 200 search item(s)
+20:56:21 | DEBUG   | fact_checker.sources.rss | NBC News: loading feed https://feeds.nbcnews.com/nbcnews/public/news
+20:56:21 | INFO    | fact_checker.pipeline | The Guardian returned 0 relevant article(s)
+20:56:21 | DEBUG   | fact_checker.sources.rss | DW: google news search saint petersburg was attacked by russia
+20:56:21 | DEBUG   | fact_checker.sources.rss | Associated Press: loaded 0 feed item(s), 200 search item(s)
+20:56:21 | DEBUG   | fact_checker.sources.rss | Associated Press: loading article text score=0.75 url=https://news.google.com/rss/articles/CBMivwFBVV95cUxQTURTSmJwTVYyTkhVRDloRndXeFVLakllUkxFNVlEYXJyX3lRTnIwWk91UHFtUVRhM0xPemU4NUFFNlU5eW5IalRDU2VCbEJkNUFlRmNwVVFXMXA2aElDX3FfeUxfdkFUOGlWbllhVm5MdUU2VkdvOFBwSy1SYmNaTVdXZGhTeGI5UURaa0U2RTZ0eklxRVVpMi05djU1SWctSm1ua043bWh0WHBpYzljUE5mSWtxNW4tSHhsNnZ5cw?oc=5
+20:56:21 | DEBUG   | fact_checker.sources.rss | Euronews: google news search saint petersburg was attacked by russia
+20:56:22 | DEBUG   | fact_checker.sources.rss | Politico: google news search saint petersburg was attacked by russia
+20:56:22 | DEBUG   | fact_checker.sources.rss | CBS News: google news search saint petersburg was attacked by russia
+20:56:22 | DEBUG   | fact_checker.sources.rss | NBC News: google news search saint petersburg was attacked by russia
+20:56:22 | DEBUG   | fact_checker.sources.rss | France 24: google news search saint petersburg attacked russia
+20:56:23 | DEBUG   | fact_checker.sources.rss | DW: google news search saint petersburg attacked russia
+20:56:23 | DEBUG   | fact_checker.sources.rss | Euronews: google news search saint petersburg attacked russia
+20:56:23 | DEBUG   | fact_checker.sources.rss | Politico: google news search saint petersburg attacked russia
+20:56:23 | DEBUG   | fact_checker.sources.rss | CBS News: google news search saint petersburg attacked russia
+20:56:23 | DEBUG   | fact_checker.sources.rss | ABC News: google news search saint petersburg was attacked by russia
+20:56:23 | DEBUG   | fact_checker.sources.rss | Associated Press: article text chars=832 title=Russia’s Putin meets with Iranian FM Araghchi in Saint Petersburg - AP News
+20:56:23 | INFO    | fact_checker.pipeline | Associated Press returned 1 relevant article(s)
+20:56:24 | DEBUG   | fact_checker.sources.rss | NBC News: google news search saint petersburg attacked russia
+20:56:24 | DEBUG   | fact_checker.sources.rss | France 24: loaded 24 feed item(s), 200 search item(s)
+20:56:24 | DEBUG   | fact_checker.sources.rss | France 24: loading article text score=0.75 url=https://www.france24.com/en/ukraine-s-attack-on-saint-petersburg-brings-war-back-to-russia
+20:56:24 | DEBUG   | fact_checker.sources.rss | Euronews: loaded 50 feed item(s), 200 search item(s)
+20:56:24 | INFO    | fact_checker.pipeline | Euronews returned 0 relevant article(s)
+20:56:24 | DEBUG   | fact_checker.sources.rss | DW: loaded 142 feed item(s), 200 search item(s)
+20:56:24 | DEBUG   | fact_checker.sources.rss | DW: loading article text score=0.75 url=https://www.dw.com/en/ukraine-drones-hit-saint-petersburg-as-economic-forum-starts/a-77400574?maca=en-rss-en-all-1573-xml-mrss
+20:56:24 | DEBUG   | fact_checker.sources.rss | ABC News: google news search saint petersburg attacked russia
+20:56:24 | DEBUG   | fact_checker.sources.rss | Politico: loaded 30 feed item(s), 200 search item(s)
+20:56:24 | INFO    | fact_checker.pipeline | Politico returned 0 relevant article(s)
+20:56:24 | DEBUG   | fact_checker.sources.rss | France 24: article text request failed for https://www.france24.com/en/ukraine-s-attack-on-saint-petersburg-brings-war-back-to-russia
+20:56:24 | DEBUG   | fact_checker.sources.rss | CBS News: loaded 30 feed item(s), 200 search item(s)
+20:56:24 | DEBUG   | fact_checker.sources.rss | France 24: article text chars=0 title=Ukraine's attack on Saint Petersburg 'brings war back to Russia'
+20:56:24 | INFO    | fact_checker.pipeline | CBS News returned 0 relevant article(s)
+20:56:24 | INFO    | fact_checker.pipeline | France 24 returned 1 relevant article(s)
+20:56:25 | DEBUG   | fact_checker.sources.rss | NBC News: loaded 25 feed item(s), 200 search item(s)
+20:56:25 | INFO    | fact_checker.pipeline | NBC News returned 0 relevant article(s)
+20:56:25 | DEBUG   | fact_checker.sources.rss | ABC News: loaded 25 feed item(s), 0 search item(s)
+20:56:25 | INFO    | fact_checker.pipeline | ABC News returned 0 relevant article(s)
+20:56:25 | DEBUG   | fact_checker.sources.rss | DW: article text chars=2208 title=Ukraine drones hit Saint Petersburg as economic forum starts
+20:56:25 | INFO    | fact_checker.pipeline | DW returned 1 relevant article(s)
+20:56:27 | WARNING | fact_checker.ollama_client | Embedding model 'nomic-embed-text' unavailable (404 Client Error: Not Found for url: http://localhost:11434/api/embed). Falling back to keyword relevance. Run `ollama pull nomic-embed-text` to enable semantic matching.
+20:56:27 | INFO    | fact_checker.ollama_client | Deterministic semantic filter kept 3/3 article(s)
+20:56:27 | INFO    | fact_checker.ollama_client | Deterministic keep [context 0.75] Associated Press: Russia’s Putin meets with Iranian FM Araghchi in Saint Petersburg - AP News
+20:56:27 | INFO    | fact_checker.ollama_client | Deterministic keep [context 0.75] France 24: Ukraine's attack on Saint Petersburg 'brings war back to Russia'
+20:56:27 | INFO    | fact_checker.ollama_client | Deterministic keep [context 0.75] DW: Ukraine drones hit Saint Petersburg as economic forum starts
+20:56:47 | DEBUG   | fact_checker.ollama_client | Raw relevance response: {
+  "articles": [
+    {
+      "id": 1,
+      "relation": "unrelated",
+      "score": 0.0,
+      "reason": "Article discusses a meeting between Putin and Iranian FM, unrelated to the claim of Saint Petersburg being attacked by Russia."
+    },
+    {
+      "id": 2,
+      "relation": "supports",
+      "score": 1.0,
+      "reason": "The article states that Ukraine's attack on Saint Petersburg 'brings war back to Russia', implying that Russia was indeed attacked by Ukraine in Saint Petersburg."
+    },
+    {
+      "id": 3,
+      "relation": "refutes",
+      "score": 1.0,
+      "reason": "The article reports that Ukrainian drones struck energy and military targets in Saint Petersburg, but it is Ukraine that performed the action of attacking Russia's territory, not the other way around."
+    }
+  ]
+}
+20:56:47 | INFO    | fact_checker.ollama_client | Semantic filter kept 2/3 article(s)
+20:56:47 | INFO    | fact_checker.ollama_client | Kept [supports 1.00] France 24: Ukraine's attack on Saint Petersburg 'brings war back to Russia'
+20:56:47 | INFO    | fact_checker.ollama_client | Kept [refutes 1.00] DW: Ukraine drones hit Saint Petersburg as economic forum starts
+20:56:47 | INFO    | fact_checker.pipeline | Collected 2 source articles. Sending to Ollama.
+20:56:47 | INFO    | fact_checker.ollama_client | Calling Ollama model=llama3.1 url=http://localhost:11434 with 2 article(s)
+20:56:57 | DEBUG   | fact_checker.ollama_client | Raw Ollama response: {
+  "verdict": "false",
+  "verified_story": "Saint Petersburg was attacked by Ukraine, not Russia.",
+  "confidence": 1.0,
+  "agreed_points": [
+    "Ukraine performed the action of attacking Saint Petersburg",
+    "The targets of the attack were energy and military facilities in Saint Petersburg"
+  ],
+  "disputed_points": [],
+  "missing_context": []
+}
+20:56:57 | INFO    | fact_checker.pipeline | Ollama returned verdict=false confidence=1.00
+20:56:57 | DEBUG   | fact_checker.db | Saving fact into SQLite database: C:\Users\2005s\PycharmProjects\coursework\facts.sqlite3
+20:56:57 | INFO    | fact_checker.pipeline | Saved checked fact to database with id=19
+20:56:57 | INFO    | __main__ | HTTP 127.0.0.1 - "POST /api/check HTTP/1.1" 200 -

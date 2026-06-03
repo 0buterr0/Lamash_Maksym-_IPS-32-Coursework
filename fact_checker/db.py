@@ -75,6 +75,38 @@ class FactDatabase:
             )
             return fact_id
 
+    def load_articles(self, limit: int = 150) -> list[SourceArticle]:
+        """Повертає раніше збережені статті як кандидатів-джерел для нової
+        перевірки. Дублікати за URL прибираються, береться найсвіжіший запис."""
+        with sqlite3.connect(self.path) as conn:
+            rows = conn.execute(
+                """
+                SELECT source_name, title, url, published_at, snippet, text,
+                       MAX(id) AS latest
+                FROM source_reports
+                WHERE url IS NOT NULL AND url != '' AND title IS NOT NULL
+                GROUP BY url
+                ORDER BY latest DESC
+                LIMIT ?
+                """,
+                (limit,),
+            ).fetchall()
+
+        articles: list[SourceArticle] = []
+        for source_name, title, url, published_at, snippet, text, _ in rows:
+            articles.append(
+                SourceArticle(
+                    source_name=source_name,
+                    title=title,
+                    url=url,
+                    published_at=published_at,
+                    snippet=snippet,
+                    text=text,
+                )
+            )
+        logger.debug("Loaded %s cached article(s) from %s", len(articles), self.path)
+        return articles
+
     def _ensure_schema(self) -> None:
         with sqlite3.connect(self.path) as conn:
             conn.executescript(
